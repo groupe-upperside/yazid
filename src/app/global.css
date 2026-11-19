@@ -5192,3 +5192,9 @@ input.picker[type='date']::-webkit-calendar-picker-indicator {
   background-color: white !important;
   border: none !important;
 }
+
+/* The Zenchef SDK pins its widget iframe at the maximum z-index, which covers the
+   cookie banner's buttons. Drop it below the banner (z-[1000]) while it is open. */
+html[data-cookie-banner] iframe[class*='zc-iframe'] {
+  --zc-widget-z-index: 999;
+}

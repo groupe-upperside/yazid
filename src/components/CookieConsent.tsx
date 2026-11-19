@@ -60,6 +60,16 @@ export default function CookieConsent({ lang }: { lang: string }) {
     return () => window.removeEventListener(OPEN_EVENT, onOpen);
   }, []);
 
+  // Keep the Zenchef widget below the banner so its buttons stay clickable.
+  useEffect(() => {
+    const root = document.documentElement;
+    if (open) root.dataset.cookieBanner = '';
+    else delete root.dataset.cookieBanner;
+    return () => {
+      delete root.dataset.cookieBanner;
+    };
+  }, [open]);
+
   const choose = (value: Consent) => {
     try {
       window.localStorage.setItem(STORAGE_KEY, value);
