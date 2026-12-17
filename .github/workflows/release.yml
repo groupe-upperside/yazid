@@ -1,0 +1,60 @@
+name: Release production
+
+on:
+    release:
+        types: [published]
+
+permissions:
+    contents: read
+
+concurrency:
+    group: yazid-production
+    cancel-in-progress: false
+
+jobs:
+    verify:
+        if: ${{ !github.event.release.prerelease && !github.event.release.draft }}
+        uses: ./.github/workflows/ci.yml
+        with:
+            publish-image: true
+
+    deploy:
+        needs: verify
+        runs-on: ubuntu-24.04
+        timeout-minutes: 15
+        environment:
+            name: Production
+            url: https://yazid-ichemrahen.com
+        steps:
+            - uses: actions/checkout@v7
+            - uses: actions/setup-node@v6
+              with:
+                  node-version-file: .nvmrc
+            - uses: actions/download-artifact@v7
+              with:
+                  name: production-image
+                  path: release/
+            - name: Define production environment
+              uses: ./.github/actions/define_env
+              with:
+                  NEXT_PUBLIC_PRISMIC_ENVIRONMENT: ${{ vars.NEXT_PUBLIC_PRISMIC_ENVIRONMENT || 'yazid' }}
+                  SNIPCART_KEY: ${{ vars.SNIPCART_KEY }}
+                  SNIPCART_SECRET_KEY: ${{ secrets.SNIPCART_SECRET_KEY }}
+                  APP_MAILJET_KEY: ${{ secrets.APP_MAILJET_KEY }}
+                  APP_MAILJET_SECRET: ${{ secrets.APP_MAILJET_SECRET }}
+                  SLICE_SIMULATOR_SECRET: ${{ secrets.SLICE_SIMULATOR_SECRET }}
+                  runtime_file: ${{ runner.temp }}/yazid-production.env
+            - name: Deploy through S4all bastion
+              uses: ./.github/actions/deployment
+              env:
+                  SSH_PRIVATE_KEY: ${{ secrets.SECURE4ALL_SSH_PRIVATE_KEY }}
+                  SSH_KNOWN_HOSTS: ${{ secrets.SECURE4ALL_KNOWN_HOSTS }}
+                  PRODUCTION_ENV_FILE: ${{ runner.temp }}/yazid-production.env
+                  BASTION_HOST: ${{ vars.SECURE4ALL_BASTION_IP || '212.106.125.38' }}
+                  BASTION_PORT: ${{ vars.SECURE4ALL_BASTION_PORT || '3615' }}
+                  BASTION_USER: ${{ vars.SECURE4ALL_BASTION_USER || 'aurore.louche' }}
+                  PRODUCTION_USER: ${{ vars.YAZID_PRODUCTION_USER || 'aurore.louche' }}
+                  RELEASE_ID: ${{ needs.verify.outputs.image-tag }}
+            - name: Remove private environment files
+              if: always()
+              run: rm -f .env "$RUNNER_TEMP/yazid-production.env"

@@ -2,7 +2,7 @@
 
 import type * as prismic from '@prismicio/client';
 
-type Simplify<T> = { [KeyType in keyof T]: T[KeyType] };
+type Simplify<T> = {[KeyType in keyof T]: T[KeyType]};
 
 type AtHomeDocumentDataSlicesSlice = ClickAndCollectGridSlice | BannerWithCalendarSlice;
 
@@ -10,47 +10,47 @@ type AtHomeDocumentDataSlicesSlice = ClickAndCollectGridSlice | BannerWithCalend
  * Content for At home documents
  */
 interface AtHomeDocumentData {
-  /**
-   * Slice Zone field in *At home*
-   *
-   * - **Field Type**: Slice Zone
-   * - **Placeholder**: *None*
-   * - **API ID Path**: at_home.slices[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#slices
-   */
-  slices: prismic.SliceZone<AtHomeDocumentDataSlicesSlice> /**
-   * Meta Title field in *At home*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A title of the page used for social media and search engines
-   * - **API ID Path**: at_home.meta_title
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */;
-  meta_title: prismic.KeyTextField;
+    /**
+     * Slice Zone field in *At home*
+     *
+     * - **Field Type**: Slice Zone
+     * - **Placeholder**: *None*
+     * - **API ID Path**: at_home.slices[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#slices
+     */
+    slices: prismic.SliceZone<AtHomeDocumentDataSlicesSlice> /**
+     * Meta Title field in *At home*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A title of the page used for social media and search engines
+     * - **API ID Path**: at_home.meta_title
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */;
+    meta_title: prismic.KeyTextField;
 
-  /**
-   * Meta Description field in *At home*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A brief summary of the page
-   * - **API ID Path**: at_home.meta_description
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  meta_description: prismic.KeyTextField;
+    /**
+     * Meta Description field in *At home*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A brief summary of the page
+     * - **API ID Path**: at_home.meta_description
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    meta_description: prismic.KeyTextField;
 
-  /**
-   * Meta Image field in *At home*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: at_home.meta_image
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  meta_image: prismic.ImageField<never>;
+    /**
+     * Meta Image field in *At home*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: at_home.meta_image
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    meta_image: prismic.ImageField<never>;
 }
 
 /**
@@ -63,9 +63,9 @@ interface AtHomeDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type AtHomeDocument<Lang extends string = string> = prismic.PrismicDocumentWithUID<
-  Simplify<AtHomeDocumentData>,
-  'at_home',
-  Lang
+    Simplify<AtHomeDocumentData>,
+    'at_home',
+    Lang
 >;
 
 type CartDocumentDataSlicesSlice = BannerWithCalendarSlice;
@@ -74,47 +74,47 @@ type CartDocumentDataSlicesSlice = BannerWithCalendarSlice;
  * Content for Cart documents
  */
 interface CartDocumentData {
-  /**
-   * Slice Zone field in *Cart*
-   *
-   * - **Field Type**: Slice Zone
-   * - **Placeholder**: *None*
-   * - **API ID Path**: cart.slices[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#slices
-   */
-  slices: prismic.SliceZone<CartDocumentDataSlicesSlice> /**
-   * Meta Title field in *Cart*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A title of the page used for social media and search engines
-   * - **API ID Path**: cart.meta_title
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */;
-  meta_title: prismic.KeyTextField;
+    /**
+     * Slice Zone field in *Cart*
+     *
+     * - **Field Type**: Slice Zone
+     * - **Placeholder**: *None*
+     * - **API ID Path**: cart.slices[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#slices
+     */
+    slices: prismic.SliceZone<CartDocumentDataSlicesSlice> /**
+     * Meta Title field in *Cart*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A title of the page used for social media and search engines
+     * - **API ID Path**: cart.meta_title
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */;
+    meta_title: prismic.KeyTextField;
 
-  /**
-   * Meta Description field in *Cart*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A brief summary of the page
-   * - **API ID Path**: cart.meta_description
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  meta_description: prismic.KeyTextField;
+    /**
+     * Meta Description field in *Cart*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A brief summary of the page
+     * - **API ID Path**: cart.meta_description
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    meta_description: prismic.KeyTextField;
 
-  /**
-   * Meta Image field in *Cart*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: cart.meta_image
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  meta_image: prismic.ImageField<never>;
+    /**
+     * Meta Image field in *Cart*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: cart.meta_image
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    meta_image: prismic.ImageField<never>;
 }
 
 /**
@@ -127,9 +127,9 @@ interface CartDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type CartDocument<Lang extends string = string> = prismic.PrismicDocumentWithUID<
-  Simplify<CartDocumentData>,
-  'cart',
-  Lang
+    Simplify<CartDocumentData>,
+    'cart',
+    Lang
 >;
 
 type CheckoutDocumentDataSlicesSlice = BannerWithCalendarSlice | BillingFormSlice;
@@ -138,47 +138,47 @@ type CheckoutDocumentDataSlicesSlice = BannerWithCalendarSlice | BillingFormSlic
  * Content for Checkout documents
  */
 interface CheckoutDocumentData {
-  /**
-   * Slice Zone field in *Checkout*
-   *
-   * - **Field Type**: Slice Zone
-   * - **Placeholder**: *None*
-   * - **API ID Path**: checkout.slices[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#slices
-   */
-  slices: prismic.SliceZone<CheckoutDocumentDataSlicesSlice> /**
-   * Meta Title field in *Checkout*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A title of the page used for social media and search engines
-   * - **API ID Path**: checkout.meta_title
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */;
-  meta_title: prismic.KeyTextField;
+    /**
+     * Slice Zone field in *Checkout*
+     *
+     * - **Field Type**: Slice Zone
+     * - **Placeholder**: *None*
+     * - **API ID Path**: checkout.slices[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#slices
+     */
+    slices: prismic.SliceZone<CheckoutDocumentDataSlicesSlice> /**
+     * Meta Title field in *Checkout*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A title of the page used for social media and search engines
+     * - **API ID Path**: checkout.meta_title
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */;
+    meta_title: prismic.KeyTextField;
 
-  /**
-   * Meta Description field in *Checkout*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A brief summary of the page
-   * - **API ID Path**: checkout.meta_description
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  meta_description: prismic.KeyTextField;
+    /**
+     * Meta Description field in *Checkout*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A brief summary of the page
+     * - **API ID Path**: checkout.meta_description
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    meta_description: prismic.KeyTextField;
 
-  /**
-   * Meta Image field in *Checkout*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: checkout.meta_image
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  meta_image: prismic.ImageField<never>;
+    /**
+     * Meta Image field in *Checkout*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: checkout.meta_image
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    meta_image: prismic.ImageField<never>;
 }
 
 /**
@@ -191,9 +191,9 @@ interface CheckoutDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type CheckoutDocument<Lang extends string = string> = prismic.PrismicDocumentWithoutUID<
-  Simplify<CheckoutDocumentData>,
-  'checkout',
-  Lang
+    Simplify<CheckoutDocumentData>,
+    'checkout',
+    Lang
 >;
 
 type ChefDocumentDataSlicesSlice = VideoAndTextGridSlice | TimelineSlice | ImageLeftAndTextGridSlice | BannerSlice;
@@ -202,47 +202,47 @@ type ChefDocumentDataSlicesSlice = VideoAndTextGridSlice | TimelineSlice | Image
  * Content for Chef documents
  */
 interface ChefDocumentData {
-  /**
-   * Slice Zone field in *Chef*
-   *
-   * - **Field Type**: Slice Zone
-   * - **Placeholder**: *None*
-   * - **API ID Path**: chef.slices[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#slices
-   */
-  slices: prismic.SliceZone<ChefDocumentDataSlicesSlice> /**
-   * Meta Title field in *Chef*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A title of the page used for social media and search engines
-   * - **API ID Path**: chef.meta_title
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */;
-  meta_title: prismic.KeyTextField;
+    /**
+     * Slice Zone field in *Chef*
+     *
+     * - **Field Type**: Slice Zone
+     * - **Placeholder**: *None*
+     * - **API ID Path**: chef.slices[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#slices
+     */
+    slices: prismic.SliceZone<ChefDocumentDataSlicesSlice> /**
+     * Meta Title field in *Chef*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A title of the page used for social media and search engines
+     * - **API ID Path**: chef.meta_title
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */;
+    meta_title: prismic.KeyTextField;
 
-  /**
-   * Meta Description field in *Chef*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A brief summary of the page
-   * - **API ID Path**: chef.meta_description
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  meta_description: prismic.KeyTextField;
+    /**
+     * Meta Description field in *Chef*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A brief summary of the page
+     * - **API ID Path**: chef.meta_description
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    meta_description: prismic.KeyTextField;
 
-  /**
-   * Meta Image field in *Chef*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: chef.meta_image
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  meta_image: prismic.ImageField<never>;
+    /**
+     * Meta Image field in *Chef*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: chef.meta_image
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    meta_image: prismic.ImageField<never>;
 }
 
 /**
@@ -255,9 +255,9 @@ interface ChefDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type ChefDocument<Lang extends string = string> = prismic.PrismicDocumentWithoutUID<
-  Simplify<ChefDocumentData>,
-  'chef',
-  Lang
+    Simplify<ChefDocumentData>,
+    'chef',
+    Lang
 >;
 
 type ComingSoonDocumentDataSlicesSlice = BannerWithTextSlice;
@@ -266,47 +266,47 @@ type ComingSoonDocumentDataSlicesSlice = BannerWithTextSlice;
  * Content for Coming soon documents
  */
 interface ComingSoonDocumentData {
-  /**
-   * Slice Zone field in *Coming soon*
-   *
-   * - **Field Type**: Slice Zone
-   * - **Placeholder**: *None*
-   * - **API ID Path**: coming_soon.slices[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#slices
-   */
-  slices: prismic.SliceZone<ComingSoonDocumentDataSlicesSlice> /**
-   * Meta Title field in *Coming soon*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A title of the page used for social media and search engines
-   * - **API ID Path**: coming_soon.meta_title
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */;
-  meta_title: prismic.KeyTextField;
+    /**
+     * Slice Zone field in *Coming soon*
+     *
+     * - **Field Type**: Slice Zone
+     * - **Placeholder**: *None*
+     * - **API ID Path**: coming_soon.slices[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#slices
+     */
+    slices: prismic.SliceZone<ComingSoonDocumentDataSlicesSlice> /**
+     * Meta Title field in *Coming soon*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A title of the page used for social media and search engines
+     * - **API ID Path**: coming_soon.meta_title
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */;
+    meta_title: prismic.KeyTextField;
 
-  /**
-   * Meta Description field in *Coming soon*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A brief summary of the page
-   * - **API ID Path**: coming_soon.meta_description
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  meta_description: prismic.KeyTextField;
+    /**
+     * Meta Description field in *Coming soon*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A brief summary of the page
+     * - **API ID Path**: coming_soon.meta_description
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    meta_description: prismic.KeyTextField;
 
-  /**
-   * Meta Image field in *Coming soon*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: coming_soon.meta_image
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  meta_image: prismic.ImageField<never>;
+    /**
+     * Meta Image field in *Coming soon*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: coming_soon.meta_image
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    meta_image: prismic.ImageField<never>;
 }
 
 /**
@@ -319,9 +319,9 @@ interface ComingSoonDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type ComingSoonDocument<Lang extends string = string> = prismic.PrismicDocumentWithUID<
-  Simplify<ComingSoonDocumentData>,
-  'coming_soon',
-  Lang
+    Simplify<ComingSoonDocumentData>,
+    'coming_soon',
+    Lang
 >;
 
 type ContactDocumentDataSlicesSlice = FormSlice;
@@ -330,47 +330,47 @@ type ContactDocumentDataSlicesSlice = FormSlice;
  * Content for Contact documents
  */
 interface ContactDocumentData {
-  /**
-   * Slice Zone field in *Contact*
-   *
-   * - **Field Type**: Slice Zone
-   * - **Placeholder**: *None*
-   * - **API ID Path**: contact.slices[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#slices
-   */
-  slices: prismic.SliceZone<ContactDocumentDataSlicesSlice> /**
-   * Meta Title field in *Contact*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A title of the page used for social media and search engines
-   * - **API ID Path**: contact.meta_title
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */;
-  meta_title: prismic.KeyTextField;
+    /**
+     * Slice Zone field in *Contact*
+     *
+     * - **Field Type**: Slice Zone
+     * - **Placeholder**: *None*
+     * - **API ID Path**: contact.slices[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#slices
+     */
+    slices: prismic.SliceZone<ContactDocumentDataSlicesSlice> /**
+     * Meta Title field in *Contact*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A title of the page used for social media and search engines
+     * - **API ID Path**: contact.meta_title
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */;
+    meta_title: prismic.KeyTextField;
 
-  /**
-   * Meta Description field in *Contact*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A brief summary of the page
-   * - **API ID Path**: contact.meta_description
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  meta_description: prismic.KeyTextField;
+    /**
+     * Meta Description field in *Contact*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A brief summary of the page
+     * - **API ID Path**: contact.meta_description
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    meta_description: prismic.KeyTextField;
 
-  /**
-   * Meta Image field in *Contact*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: contact.meta_image
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  meta_image: prismic.ImageField<never>;
+    /**
+     * Meta Image field in *Contact*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: contact.meta_image
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    meta_image: prismic.ImageField<never>;
 }
 
 /**
@@ -383,58 +383,58 @@ interface ContactDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type ContactDocument<Lang extends string = string> = prismic.PrismicDocumentWithUID<
-  Simplify<ContactDocumentData>,
-  'contact',
-  Lang
+    Simplify<ContactDocumentData>,
+    'contact',
+    Lang
 >;
 
 /**
  * Content for Contact footer documents
  */
 interface ContactFooterDocumentData {
-  /**
-   * Title field in *Contact footer*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: contact_footer.title
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title field in *Contact footer*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: contact_footer.title
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Link field in *Contact footer*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: contact_footer.link
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *Contact footer*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: contact_footer.link
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 
-  /**
-   * Description field in *Contact footer*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: contact_footer.description
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  description: prismic.KeyTextField;
+    /**
+     * Description field in *Contact footer*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: contact_footer.description
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    description: prismic.KeyTextField;
 
-  /**
-   * Label field in *Contact footer*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: contact_footer.label
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  label: prismic.KeyTextField;
+    /**
+     * Label field in *Contact footer*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: contact_footer.label
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    label: prismic.KeyTextField;
 }
 
 /**
@@ -447,9 +447,9 @@ interface ContactFooterDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type ContactFooterDocument<Lang extends string = string> = prismic.PrismicDocumentWithoutUID<
-  Simplify<ContactFooterDocumentData>,
-  'contact_footer',
-  Lang
+    Simplify<ContactFooterDocumentData>,
+    'contact_footer',
+    Lang
 >;
 
 type CreationsDocumentDataSlicesSlice = ImageGridSlice;
@@ -458,47 +458,47 @@ type CreationsDocumentDataSlicesSlice = ImageGridSlice;
  * Content for Creations documents
  */
 interface CreationsDocumentData {
-  /**
-   * Slice Zone field in *Creations*
-   *
-   * - **Field Type**: Slice Zone
-   * - **Placeholder**: *None*
-   * - **API ID Path**: creations.slices[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#slices
-   */
-  slices: prismic.SliceZone<CreationsDocumentDataSlicesSlice> /**
-   * Meta Title field in *Creations*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A title of the page used for social media and search engines
-   * - **API ID Path**: creations.meta_title
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */;
-  meta_title: prismic.KeyTextField;
+    /**
+     * Slice Zone field in *Creations*
+     *
+     * - **Field Type**: Slice Zone
+     * - **Placeholder**: *None*
+     * - **API ID Path**: creations.slices[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#slices
+     */
+    slices: prismic.SliceZone<CreationsDocumentDataSlicesSlice> /**
+     * Meta Title field in *Creations*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A title of the page used for social media and search engines
+     * - **API ID Path**: creations.meta_title
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */;
+    meta_title: prismic.KeyTextField;
 
-  /**
-   * Meta Description field in *Creations*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A brief summary of the page
-   * - **API ID Path**: creations.meta_description
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  meta_description: prismic.KeyTextField;
+    /**
+     * Meta Description field in *Creations*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A brief summary of the page
+     * - **API ID Path**: creations.meta_description
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    meta_description: prismic.KeyTextField;
 
-  /**
-   * Meta Image field in *Creations*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: creations.meta_image
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  meta_image: prismic.ImageField<never>;
+    /**
+     * Meta Image field in *Creations*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: creations.meta_image
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    meta_image: prismic.ImageField<never>;
 }
 
 /**
@@ -511,47 +511,47 @@ interface CreationsDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type CreationsDocument<Lang extends string = string> = prismic.PrismicDocumentWithoutUID<
-  Simplify<CreationsDocumentData>,
-  'creations',
-  Lang
+    Simplify<CreationsDocumentData>,
+    'creations',
+    Lang
 >;
 
 /**
  * Content for Dropdown cart documents
  */
 interface DropdownCartDocumentData {
-  /**
-   * Title bold field in *Dropdown cart*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: dropdown_cart.title_bold
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_bold: prismic.KeyTextField;
+    /**
+     * Title bold field in *Dropdown cart*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: dropdown_cart.title_bold
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_bold: prismic.KeyTextField;
 
-  /**
-   * Total  field in *Dropdown cart*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: dropdown_cart.total
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  total: prismic.KeyTextField;
+    /**
+     * Total  field in *Dropdown cart*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: dropdown_cart.total
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    total: prismic.KeyTextField;
 
-  /**
-   * Button label field in *Dropdown cart*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: dropdown_cart.button_label
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  button_label: prismic.KeyTextField;
+    /**
+     * Button label field in *Dropdown cart*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: dropdown_cart.button_label
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    button_label: prismic.KeyTextField;
 }
 
 /**
@@ -564,118 +564,118 @@ interface DropdownCartDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type DropdownCartDocument<Lang extends string = string> = prismic.PrismicDocumentWithoutUID<
-  Simplify<DropdownCartDocumentData>,
-  'dropdown_cart',
-  Lang
+    Simplify<DropdownCartDocumentData>,
+    'dropdown_cart',
+    Lang
 >;
 
 /**
  * Item in *footer → Navigation*
  */
 export interface FooterDocumentDataNavigationItem {
-  /**
-   * Label field in *footer → Navigation*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: footer.navigation[].label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  label: prismic.KeyTextField;
+    /**
+     * Label field in *footer → Navigation*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: footer.navigation[].label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    label: prismic.KeyTextField;
 
-  /**
-   * Link field in *footer → Navigation*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: footer.navigation[].link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *footer → Navigation*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: footer.navigation[].link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 
-  /**
-   * Logo field in *footer → Navigation*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: footer.navigation[].logo
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  logo: prismic.ImageField<never>;
+    /**
+     * Logo field in *footer → Navigation*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: footer.navigation[].logo
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    logo: prismic.ImageField<never>;
 }
 
 /**
  * Item in *footer → General links*
  */
 export interface FooterDocumentDataGeneralLinksItem {
-  /**
-   * Label field in *footer → General links*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: footer.general_links[].label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  label: prismic.KeyTextField;
+    /**
+     * Label field in *footer → General links*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: footer.general_links[].label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    label: prismic.KeyTextField;
 
-  /**
-   * Link field in *footer → General links*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: footer.general_links[].link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *footer → General links*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: footer.general_links[].link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 }
 
 /**
  * Content for footer documents
  */
 interface FooterDocumentData {
-  /**
-   * Navigation field in *footer*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: footer.navigation[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  navigation: prismic.GroupField<Simplify<FooterDocumentDataNavigationItem>>;
+    /**
+     * Navigation field in *footer*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: footer.navigation[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    navigation: prismic.GroupField<Simplify<FooterDocumentDataNavigationItem>>;
 
-  /**
-   * General links field in *footer*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: footer.general_links[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  general_links: prismic.GroupField<Simplify<FooterDocumentDataGeneralLinksItem>>;
+    /**
+     * General links field in *footer*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: footer.general_links[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    general_links: prismic.GroupField<Simplify<FooterDocumentDataGeneralLinksItem>>;
 
-  /**
-   * Copyright field in *footer*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: footer.copyright
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  copyright: prismic.KeyTextField;
+    /**
+     * Copyright field in *footer*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: footer.copyright
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    copyright: prismic.KeyTextField;
 
-  /**
-   * Protected brand field in *footer*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: footer.protected_brand
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  protected_brand: prismic.KeyTextField;
+    /**
+     * Protected brand field in *footer*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: footer.protected_brand
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    protected_brand: prismic.KeyTextField;
 }
 
 /**
@@ -688,74 +688,70 @@ interface FooterDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type FooterDocument<Lang extends string = string> = prismic.PrismicDocumentWithoutUID<
-  Simplify<FooterDocumentData>,
-  'footer',
-  Lang
+    Simplify<FooterDocumentData>,
+    'footer',
+    Lang
 >;
 
 type HomepageDocumentDataSlicesSlice =
-  | DividerSlice
-  | ImageGridSlice
-  | ImageSliderSlice
-  | ImageCardWithCtaSlice
-  | ImageLeftAndTextGridSlice;
+    DividerSlice | ImageGridSlice | ImageSliderSlice | ImageCardWithCtaSlice | ImageLeftAndTextGridSlice;
 
 /**
  * Content for Homepage documents
  */
 interface HomepageDocumentData {
-  /**
-   * Title field in *Homepage*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: homepage.title
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title field in *Homepage*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: homepage.title
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Slice Zone field in *Homepage*
-   *
-   * - **Field Type**: Slice Zone
-   * - **Placeholder**: *None*
-   * - **API ID Path**: homepage.slices[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#slices
-   */
-  slices: prismic.SliceZone<HomepageDocumentDataSlicesSlice> /**
-   * Meta Title field in *Homepage*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A title of the page used for social media and search engines
-   * - **API ID Path**: homepage.meta_title
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */;
-  meta_title: prismic.KeyTextField;
+    /**
+     * Slice Zone field in *Homepage*
+     *
+     * - **Field Type**: Slice Zone
+     * - **Placeholder**: *None*
+     * - **API ID Path**: homepage.slices[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#slices
+     */
+    slices: prismic.SliceZone<HomepageDocumentDataSlicesSlice> /**
+     * Meta Title field in *Homepage*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A title of the page used for social media and search engines
+     * - **API ID Path**: homepage.meta_title
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */;
+    meta_title: prismic.KeyTextField;
 
-  /**
-   * Meta Description field in *Homepage*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A brief summary of the page
-   * - **API ID Path**: homepage.meta_description
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  meta_description: prismic.KeyTextField;
+    /**
+     * Meta Description field in *Homepage*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A brief summary of the page
+     * - **API ID Path**: homepage.meta_description
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    meta_description: prismic.KeyTextField;
 
-  /**
-   * Meta Image field in *Homepage*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: homepage.meta_image
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  meta_image: prismic.ImageField<never>;
+    /**
+     * Meta Image field in *Homepage*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: homepage.meta_image
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    meta_image: prismic.ImageField<never>;
 }
 
 /**
@@ -768,34 +764,34 @@ interface HomepageDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type HomepageDocument<Lang extends string = string> = prismic.PrismicDocumentWithoutUID<
-  Simplify<HomepageDocumentData>,
-  'homepage',
-  Lang
+    Simplify<HomepageDocumentData>,
+    'homepage',
+    Lang
 >;
 
 /**
  * Item in *Job offer → Contracts details*
  */
 export interface JobOfferDocumentDataContractsDetailsItem {
-  /**
-   * Title field in *Job offer → Contracts details*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.contracts_details[].title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title field in *Job offer → Contracts details*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.contracts_details[].title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * description field in *Job offer → Contracts details*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.contracts_details[].description
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  description: prismic.KeyTextField;
+    /**
+     * description field in *Job offer → Contracts details*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.contracts_details[].description
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    description: prismic.KeyTextField;
 }
 
 type JobOfferDocumentDataSlicesSlice = JobSidebarSlice | DividerSlice | PageTitleUnderlinedSlice | BannerSlice;
@@ -804,146 +800,146 @@ type JobOfferDocumentDataSlicesSlice = JobSidebarSlice | DividerSlice | PageTitl
  * Content for Job offer documents
  */
 interface JobOfferDocumentData {
-  /**
-   * Job description field in *Job offer*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.job_description
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  job_description: prismic.RichTextField;
+    /**
+     * Job description field in *Job offer*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.job_description
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    job_description: prismic.RichTextField;
 
-  /**
-   * Technical Skills title field in *Job offer*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.skills_title
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  skills_title: prismic.KeyTextField;
+    /**
+     * Technical Skills title field in *Job offer*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.skills_title
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    skills_title: prismic.KeyTextField;
 
-  /**
-   * Technical Skills field in *Job offer*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.skills
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  skills: prismic.RichTextField;
+    /**
+     * Technical Skills field in *Job offer*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.skills
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    skills: prismic.RichTextField;
 
-  /**
-   * Soft skills title field in *Job offer*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.soft_skills_title
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  soft_skills_title: prismic.KeyTextField;
+    /**
+     * Soft skills title field in *Job offer*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.soft_skills_title
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    soft_skills_title: prismic.KeyTextField;
 
-  /**
-   * Soft skills field in *Job offer*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.soft_skills
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  soft_skills: prismic.RichTextField;
+    /**
+     * Soft skills field in *Job offer*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.soft_skills
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    soft_skills: prismic.RichTextField;
 
-  /**
-   * Profile title field in *Job offer*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.profile_title
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  profile_title: prismic.KeyTextField;
+    /**
+     * Profile title field in *Job offer*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.profile_title
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    profile_title: prismic.KeyTextField;
 
-  /**
-   * Profile field in *Job offer*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.profile
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  profile: prismic.RichTextField;
+    /**
+     * Profile field in *Job offer*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.profile
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    profile: prismic.RichTextField;
 
-  /**
-   * Contracts details field in *Job offer*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.contracts_details[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  contracts_details: prismic.GroupField<Simplify<JobOfferDocumentDataContractsDetailsItem>>;
+    /**
+     * Contracts details field in *Job offer*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.contracts_details[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    contracts_details: prismic.GroupField<Simplify<JobOfferDocumentDataContractsDetailsItem>>;
 
-  /**
-   * Join us field in *Job offer*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.join_us
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  join_us: prismic.KeyTextField;
+    /**
+     * Join us field in *Job offer*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.join_us
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    join_us: prismic.KeyTextField;
 
-  /**
-   * Slice Zone field in *Job offer*
-   *
-   * - **Field Type**: Slice Zone
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.slices[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#slices
-   */
-  slices: prismic.SliceZone<JobOfferDocumentDataSlicesSlice> /**
-   * Meta Title field in *Job offer*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A title of the page used for social media and search engines
-   * - **API ID Path**: job_offer.meta_title
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */;
-  meta_title: prismic.KeyTextField;
+    /**
+     * Slice Zone field in *Job offer*
+     *
+     * - **Field Type**: Slice Zone
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.slices[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#slices
+     */
+    slices: prismic.SliceZone<JobOfferDocumentDataSlicesSlice> /**
+     * Meta Title field in *Job offer*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A title of the page used for social media and search engines
+     * - **API ID Path**: job_offer.meta_title
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */;
+    meta_title: prismic.KeyTextField;
 
-  /**
-   * Meta Description field in *Job offer*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A brief summary of the page
-   * - **API ID Path**: job_offer.meta_description
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  meta_description: prismic.KeyTextField;
+    /**
+     * Meta Description field in *Job offer*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A brief summary of the page
+     * - **API ID Path**: job_offer.meta_description
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    meta_description: prismic.KeyTextField;
 
-  /**
-   * Meta Image field in *Job offer*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offer.meta_image
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  meta_image: prismic.ImageField<never>;
+    /**
+     * Meta Image field in *Job offer*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offer.meta_image
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    meta_image: prismic.ImageField<never>;
 }
 
 /**
@@ -956,223 +952,223 @@ interface JobOfferDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type JobOfferDocument<Lang extends string = string> = prismic.PrismicDocumentWithUID<
-  Simplify<JobOfferDocumentData>,
-  'job_offer',
-  Lang
+    Simplify<JobOfferDocumentData>,
+    'job_offer',
+    Lang
 >;
 
 /**
  * Item in *Header → Navigation Left*
  */
 export interface MetaDocumentDataNavigationItem {
-  /**
-   * Link field in *Header → Navigation Left*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.navigation[].link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *Header → Navigation Left*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.navigation[].link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 
-  /**
-   * Label field in *Header → Navigation Left*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.navigation[].label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  label: prismic.KeyTextField;
+    /**
+     * Label field in *Header → Navigation Left*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.navigation[].label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    label: prismic.KeyTextField;
 
-  /**
-   * Custom action field in *Header → Navigation Left*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.navigation[].custom_action
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  custom_action: prismic.KeyTextField;
+    /**
+     * Custom action field in *Header → Navigation Left*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.navigation[].custom_action
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    custom_action: prismic.KeyTextField;
 }
 
 /**
  * Item in *Header → Navigation right*
  */
 export interface MetaDocumentDataNavigationRightItem {
-  /**
-   * Link field in *Header → Navigation right*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.navigation_right[].link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *Header → Navigation right*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.navigation_right[].link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 
-  /**
-   * Label field in *Header → Navigation right*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.navigation_right[].label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  label: prismic.KeyTextField;
+    /**
+     * Label field in *Header → Navigation right*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.navigation_right[].label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    label: prismic.KeyTextField;
 }
 
 /**
  * Item in *Header → Icons*
  */
 export interface MetaDocumentDataIconsItem {
-  /**
-   * Icon field in *Header → Icons*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.icons[].icon
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  icon: prismic.ImageField<never>;
+    /**
+     * Icon field in *Header → Icons*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.icons[].icon
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    icon: prismic.ImageField<never>;
 
-  /**
-   * Link field in *Header → Icons*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.icons[].link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *Header → Icons*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.icons[].link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 }
 
 /**
  * Item in *Header → Sidebar*
  */
 export interface MetaDocumentDataSidebarItem {
-  /**
-   * Link field in *Header → Sidebar*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.sidebar[].link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *Header → Sidebar*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.sidebar[].link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 
-  /**
-   * Label field in *Header → Sidebar*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.sidebar[].label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  label: prismic.KeyTextField;
+    /**
+     * Label field in *Header → Sidebar*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.sidebar[].label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    label: prismic.KeyTextField;
 }
 
 /**
  * Content for Header documents
  */
 interface MetaDocumentData {
-  /**
-   * Top info field in *Header*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.top_info
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  top_info: prismic.KeyTextField;
+    /**
+     * Top info field in *Header*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.top_info
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    top_info: prismic.KeyTextField;
 
-  /**
-   * Site title field in *Header*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.site_title
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  site_title: prismic.KeyTextField;
+    /**
+     * Site title field in *Header*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.site_title
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    site_title: prismic.KeyTextField;
 
-  /**
-   * OG Image field in *Header*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.og_image
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  og_image: prismic.ImageField<never>;
+    /**
+     * OG Image field in *Header*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.og_image
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    og_image: prismic.ImageField<never>;
 
-  /**
-   * Meta Description field in *Header*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.meta_description
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  meta_description: prismic.KeyTextField;
+    /**
+     * Meta Description field in *Header*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.meta_description
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    meta_description: prismic.KeyTextField;
 
-  /**
-   * Navigation Left field in *Header*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.navigation[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  navigation: prismic.GroupField<Simplify<MetaDocumentDataNavigationItem>>;
+    /**
+     * Navigation Left field in *Header*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.navigation[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    navigation: prismic.GroupField<Simplify<MetaDocumentDataNavigationItem>>;
 
-  /**
-   * Navigation right field in *Header*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.navigation_right[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  navigation_right: prismic.GroupField<Simplify<MetaDocumentDataNavigationRightItem>>;
+    /**
+     * Navigation right field in *Header*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.navigation_right[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    navigation_right: prismic.GroupField<Simplify<MetaDocumentDataNavigationRightItem>>;
 
-  /**
-   * Icons field in *Header*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.icons[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  icons: prismic.GroupField<Simplify<MetaDocumentDataIconsItem>>;
+    /**
+     * Icons field in *Header*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.icons[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    icons: prismic.GroupField<Simplify<MetaDocumentDataIconsItem>>;
 
-  /**
-   * Sidebar field in *Header*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.sidebar[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  sidebar: prismic.GroupField<Simplify<MetaDocumentDataSidebarItem>>;
+    /**
+     * Sidebar field in *Header*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.sidebar[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    sidebar: prismic.GroupField<Simplify<MetaDocumentDataSidebarItem>>;
 
-  /**
-   * Home Link field in *Header*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: meta.home_link
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  home_link: prismic.LinkField;
+    /**
+     * Home Link field in *Header*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: meta.home_link
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    home_link: prismic.LinkField;
 }
 
 /**
@@ -1185,81 +1181,81 @@ interface MetaDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type MetaDocument<Lang extends string = string> = prismic.PrismicDocumentWithoutUID<
-  Simplify<MetaDocumentData>,
-  'meta',
-  Lang
+    Simplify<MetaDocumentData>,
+    'meta',
+    Lang
 >;
 
 type PageDocumentDataSlicesSlice =
-  | FeatureGridSlice
-  | CtaRowSlice
-  | JobOffersSlice
-  | BlockTextCenteredSlice
-  | TextAndStepperSlice
-  | CustomerLogosSlice
-  | ImageLeftAndTextGridSlice
-  | ImageTextAndCtaGridLeftSlice
-  | DividerSlice
-  | ImageGridSlice
-  | PageTitleUnderlinedSlice
-  | BannerSlice;
+    | FeatureGridSlice
+    | CtaRowSlice
+    | JobOffersSlice
+    | BlockTextCenteredSlice
+    | TextAndStepperSlice
+    | CustomerLogosSlice
+    | ImageLeftAndTextGridSlice
+    | ImageTextAndCtaGridLeftSlice
+    | DividerSlice
+    | ImageGridSlice
+    | PageTitleUnderlinedSlice
+    | BannerSlice;
 
 /**
  * Content for Page documents
  */
 interface PageDocumentData {
-  /**
-   * Title field in *Page*
-   *
-   * - **Field Type**: Title
-   * - **Placeholder**: *None*
-   * - **API ID Path**: page.title
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  title: prismic.TitleField;
+    /**
+     * Title field in *Page*
+     *
+     * - **Field Type**: Title
+     * - **Placeholder**: *None*
+     * - **API ID Path**: page.title
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    title: prismic.TitleField;
 
-  /**
-   * Slice Zone field in *Page*
-   *
-   * - **Field Type**: Slice Zone
-   * - **Placeholder**: *None*
-   * - **API ID Path**: page.slices[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#slices
-   */
-  slices: prismic.SliceZone<PageDocumentDataSlicesSlice> /**
-   * Meta Title field in *Page*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A title of the page used for social media and search engines
-   * - **API ID Path**: page.meta_title
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */;
-  meta_title: prismic.KeyTextField;
+    /**
+     * Slice Zone field in *Page*
+     *
+     * - **Field Type**: Slice Zone
+     * - **Placeholder**: *None*
+     * - **API ID Path**: page.slices[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#slices
+     */
+    slices: prismic.SliceZone<PageDocumentDataSlicesSlice> /**
+     * Meta Title field in *Page*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A title of the page used for social media and search engines
+     * - **API ID Path**: page.meta_title
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */;
+    meta_title: prismic.KeyTextField;
 
-  /**
-   * Meta Description field in *Page*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A brief summary of the page
-   * - **API ID Path**: page.meta_description
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  meta_description: prismic.KeyTextField;
+    /**
+     * Meta Description field in *Page*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A brief summary of the page
+     * - **API ID Path**: page.meta_description
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    meta_description: prismic.KeyTextField;
 
-  /**
-   * Meta Image field in *Page*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: page.meta_image
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  meta_image: prismic.ImageField<never>;
+    /**
+     * Meta Image field in *Page*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: page.meta_image
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    meta_image: prismic.ImageField<never>;
 }
 
 /**
@@ -1272,9 +1268,9 @@ interface PageDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type PageDocument<Lang extends string = string> = prismic.PrismicDocumentWithUID<
-  Simplify<PageDocumentData>,
-  'page',
-  Lang
+    Simplify<PageDocumentData>,
+    'page',
+    Lang
 >;
 
 type PressDocumentDataSlicesSlice = PressCardSlice;
@@ -1283,69 +1279,69 @@ type PressDocumentDataSlicesSlice = PressCardSlice;
  * Content for Press documents
  */
 interface PressDocumentData {
-  /**
-   * title field in *Press*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: press.title
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * title field in *Press*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: press.title
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * description field in *Press*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: press.description
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * description field in *Press*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: press.description
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * Slice Zone field in *Press*
-   *
-   * - **Field Type**: Slice Zone
-   * - **Placeholder**: *None*
-   * - **API ID Path**: press.slices[]
-   * - **Tab**: Main
-   * - **Documentation**: https://prismic.io/docs/field#slices
-   */
-  slices: prismic.SliceZone<PressDocumentDataSlicesSlice> /**
-   * Meta Title field in *Press*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A title of the page used for social media and search engines
-   * - **API ID Path**: press.meta_title
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */;
-  meta_title: prismic.KeyTextField;
+    /**
+     * Slice Zone field in *Press*
+     *
+     * - **Field Type**: Slice Zone
+     * - **Placeholder**: *None*
+     * - **API ID Path**: press.slices[]
+     * - **Tab**: Main
+     * - **Documentation**: https://prismic.io/docs/field#slices
+     */
+    slices: prismic.SliceZone<PressDocumentDataSlicesSlice> /**
+     * Meta Title field in *Press*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A title of the page used for social media and search engines
+     * - **API ID Path**: press.meta_title
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */;
+    meta_title: prismic.KeyTextField;
 
-  /**
-   * Meta Description field in *Press*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: A brief summary of the page
-   * - **API ID Path**: press.meta_description
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  meta_description: prismic.KeyTextField;
+    /**
+     * Meta Description field in *Press*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: A brief summary of the page
+     * - **API ID Path**: press.meta_description
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    meta_description: prismic.KeyTextField;
 
-  /**
-   * Meta Image field in *Press*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: press.meta_image
-   * - **Tab**: SEO & Metadata
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  meta_image: prismic.ImageField<never>;
+    /**
+     * Meta Image field in *Press*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: press.meta_image
+     * - **Tab**: SEO & Metadata
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    meta_image: prismic.ImageField<never>;
 }
 
 /**
@@ -1358,41 +1354,41 @@ interface PressDocumentData {
  * @typeParam Lang - Language API ID of the document.
  */
 export type PressDocument<Lang extends string = string> = prismic.PrismicDocumentWithoutUID<
-  Simplify<PressDocumentData>,
-  'press',
-  Lang
+    Simplify<PressDocumentData>,
+    'press',
+    Lang
 >;
 
 export type AllDocumentTypes =
-  | AtHomeDocument
-  | CartDocument
-  | CheckoutDocument
-  | ChefDocument
-  | ComingSoonDocument
-  | ContactDocument
-  | ContactFooterDocument
-  | CreationsDocument
-  | DropdownCartDocument
-  | FooterDocument
-  | HomepageDocument
-  | JobOfferDocument
-  | MetaDocument
-  | PageDocument
-  | PressDocument;
+    | AtHomeDocument
+    | CartDocument
+    | CheckoutDocument
+    | ChefDocument
+    | ComingSoonDocument
+    | ContactDocument
+    | ContactFooterDocument
+    | CreationsDocument
+    | DropdownCartDocument
+    | FooterDocument
+    | HomepageDocument
+    | JobOfferDocument
+    | MetaDocument
+    | PageDocument
+    | PressDocument;
 
 /**
  * Primary content in *Banner → Default → Primary*
  */
 export interface BannerSliceDefaultPrimary {
-  /**
-   * Image field in *Banner → Default → Primary*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner.default.primary.image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * Image field in *Banner → Default → Primary*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner.default.primary.image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 }
 
 /**
@@ -1422,136 +1418,136 @@ export type BannerSlice = prismic.SharedSlice<'banner', BannerSliceVariation>;
  * Item in *BannerWithCalendar → Default → Primary → Excluded dates*
  */
 export interface BannerWithCalendarSliceDefaultPrimaryExcludedDatesItem {
-  /**
-   * Date field in *BannerWithCalendar → Default → Primary → Excluded dates*
-   *
-   * - **Field Type**: Date
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.default.primary.excluded_dates[].date
-   * - **Documentation**: https://prismic.io/docs/field#date
-   */
-  date: prismic.DateField;
+    /**
+     * Date field in *BannerWithCalendar → Default → Primary → Excluded dates*
+     *
+     * - **Field Type**: Date
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.default.primary.excluded_dates[].date
+     * - **Documentation**: https://prismic.io/docs/field#date
+     */
+    date: prismic.DateField;
 }
 
 /**
  * Item in *BannerWithCalendar → Calendar Only → Primary → Excluded dates*
  */
 export interface BannerWithCalendarSliceCalendarOnlyPrimaryExcludedDatesItem {
-  /**
-   * Date field in *BannerWithCalendar → Calendar Only → Primary → Excluded dates*
-   *
-   * - **Field Type**: Date
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.calendarOnly.primary.excluded_dates[].date
-   * - **Documentation**: https://prismic.io/docs/field#date
-   */
-  date: prismic.DateField;
+    /**
+     * Date field in *BannerWithCalendar → Calendar Only → Primary → Excluded dates*
+     *
+     * - **Field Type**: Date
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.calendarOnly.primary.excluded_dates[].date
+     * - **Documentation**: https://prismic.io/docs/field#date
+     */
+    date: prismic.DateField;
 }
 
 /**
  * Primary content in *BannerWithCalendar → Default → Primary*
  */
 export interface BannerWithCalendarSliceDefaultPrimary {
-  /**
-   * Title bold field in *BannerWithCalendar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.default.primary.title_bold
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_bold: prismic.KeyTextField;
+    /**
+     * Title bold field in *BannerWithCalendar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.default.primary.title_bold
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_bold: prismic.KeyTextField;
 
-  /**
-   * Upper separator text field in *BannerWithCalendar → Default → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.default.primary.upper_separator_text
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  upper_separator_text: prismic.RichTextField;
+    /**
+     * Upper separator text field in *BannerWithCalendar → Default → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.default.primary.upper_separator_text
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    upper_separator_text: prismic.RichTextField;
 
-  /**
-   * Lower separator text field in *BannerWithCalendar → Default → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.default.primary.lower_separator_text
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  lower_separator_text: prismic.RichTextField;
+    /**
+     * Lower separator text field in *BannerWithCalendar → Default → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.default.primary.lower_separator_text
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    lower_separator_text: prismic.RichTextField;
 
-  /**
-   * Pick up date title field in *BannerWithCalendar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.default.primary.pick_up_date_title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  pick_up_date_title: prismic.KeyTextField;
+    /**
+     * Pick up date title field in *BannerWithCalendar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.default.primary.pick_up_date_title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    pick_up_date_title: prismic.KeyTextField;
 
-  /**
-   * Pick up date title uppercase field in *BannerWithCalendar → Default → Primary*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: false
-   * - **API ID Path**: banner_with_calendar.default.primary.pick_up_date_title_uppercase
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  pick_up_date_title_uppercase: prismic.BooleanField;
+    /**
+     * Pick up date title uppercase field in *BannerWithCalendar → Default → Primary*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: false
+     * - **API ID Path**: banner_with_calendar.default.primary.pick_up_date_title_uppercase
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    pick_up_date_title_uppercase: prismic.BooleanField;
 
-  /**
-   * Pick up date description field in *BannerWithCalendar → Default → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.default.primary.pick_up_date_description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  pick_up_date_description: prismic.RichTextField;
+    /**
+     * Pick up date description field in *BannerWithCalendar → Default → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.default.primary.pick_up_date_description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    pick_up_date_description: prismic.RichTextField;
 
-  /**
-   * Button position field in *BannerWithCalendar → Default → Primary*
-   *
-   * - **Field Type**: Select
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.default.primary.button_position
-   * - **Documentation**: https://prismic.io/docs/field#select
-   */
-  button_position: prismic.SelectField<'right' | 'bottom'>;
+    /**
+     * Button position field in *BannerWithCalendar → Default → Primary*
+     *
+     * - **Field Type**: Select
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.default.primary.button_position
+     * - **Documentation**: https://prismic.io/docs/field#select
+     */
+    button_position: prismic.SelectField<'right' | 'bottom'>;
 
-  /**
-   * Pick up date day field in *BannerWithCalendar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.default.primary.pick_up_date_day
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  pick_up_date_day: prismic.KeyTextField;
+    /**
+     * Pick up date day field in *BannerWithCalendar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.default.primary.pick_up_date_day
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    pick_up_date_day: prismic.KeyTextField;
 
-  /**
-   * Pick up date slot field in *BannerWithCalendar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.default.primary.pick_up_date_slot
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  pick_up_date_slot: prismic.KeyTextField;
+    /**
+     * Pick up date slot field in *BannerWithCalendar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.default.primary.pick_up_date_slot
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    pick_up_date_slot: prismic.KeyTextField;
 
-  /**
-   * Excluded dates field in *BannerWithCalendar → Default → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.default.primary.excluded_dates[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  excluded_dates: prismic.GroupField<Simplify<BannerWithCalendarSliceDefaultPrimaryExcludedDatesItem>>;
+    /**
+     * Excluded dates field in *BannerWithCalendar → Default → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.default.primary.excluded_dates[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    excluded_dates: prismic.GroupField<Simplify<BannerWithCalendarSliceDefaultPrimaryExcludedDatesItem>>;
 }
 
 /**
@@ -1562,126 +1558,126 @@ export interface BannerWithCalendarSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type BannerWithCalendarSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<BannerWithCalendarSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<BannerWithCalendarSliceDefaultPrimary>,
+    never
 >;
 
 /**
  * Primary content in *BannerWithCalendar → Calendar Only → Primary*
  */
 export interface BannerWithCalendarSliceCalendarOnlyPrimary {
-  /**
-   * title_bold field in *BannerWithCalendar → Calendar Only → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.calendarOnly.primary.title_bold
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_bold: prismic.KeyTextField;
+    /**
+     * title_bold field in *BannerWithCalendar → Calendar Only → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.calendarOnly.primary.title_bold
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_bold: prismic.KeyTextField;
 
-  /**
-   * Pick up date title field in *BannerWithCalendar → Calendar Only → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.calendarOnly.primary.pick_up_date_title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  pick_up_date_title: prismic.KeyTextField;
+    /**
+     * Pick up date title field in *BannerWithCalendar → Calendar Only → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.calendarOnly.primary.pick_up_date_title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    pick_up_date_title: prismic.KeyTextField;
 
-  /**
-   * Pick up date title uppercase field in *BannerWithCalendar → Calendar Only → Primary*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: false
-   * - **API ID Path**: banner_with_calendar.calendarOnly.primary.pick_up_date_title_uppercase
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  pick_up_date_title_uppercase: prismic.BooleanField;
+    /**
+     * Pick up date title uppercase field in *BannerWithCalendar → Calendar Only → Primary*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: false
+     * - **API ID Path**: banner_with_calendar.calendarOnly.primary.pick_up_date_title_uppercase
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    pick_up_date_title_uppercase: prismic.BooleanField;
 
-  /**
-   * Pick up date description field in *BannerWithCalendar → Calendar Only → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.calendarOnly.primary.pick_up_date_description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  pick_up_date_description: prismic.RichTextField;
+    /**
+     * Pick up date description field in *BannerWithCalendar → Calendar Only → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.calendarOnly.primary.pick_up_date_description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    pick_up_date_description: prismic.RichTextField;
 
-  /**
-   * Button position field in *BannerWithCalendar → Calendar Only → Primary*
-   *
-   * - **Field Type**: Select
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.calendarOnly.primary.button_position
-   * - **Documentation**: https://prismic.io/docs/field#select
-   */
-  button_position: prismic.SelectField<'right' | 'bottom'>;
+    /**
+     * Button position field in *BannerWithCalendar → Calendar Only → Primary*
+     *
+     * - **Field Type**: Select
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.calendarOnly.primary.button_position
+     * - **Documentation**: https://prismic.io/docs/field#select
+     */
+    button_position: prismic.SelectField<'right' | 'bottom'>;
 
-  /**
-   * Pick up date day field in *BannerWithCalendar → Calendar Only → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.calendarOnly.primary.pick_up_date_day
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  pick_up_date_day: prismic.KeyTextField;
+    /**
+     * Pick up date day field in *BannerWithCalendar → Calendar Only → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.calendarOnly.primary.pick_up_date_day
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    pick_up_date_day: prismic.KeyTextField;
 
-  /**
-   * Pick up date slot field in *BannerWithCalendar → Calendar Only → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.calendarOnly.primary.pick_up_date_slot
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  pick_up_date_slot: prismic.KeyTextField;
+    /**
+     * Pick up date slot field in *BannerWithCalendar → Calendar Only → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.calendarOnly.primary.pick_up_date_slot
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    pick_up_date_slot: prismic.KeyTextField;
 
-  /**
-   * Padding bottom field in *BannerWithCalendar → Calendar Only → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.calendarOnly.primary.padding_bottom
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  padding_bottom: prismic.KeyTextField;
+    /**
+     * Padding bottom field in *BannerWithCalendar → Calendar Only → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.calendarOnly.primary.padding_bottom
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    padding_bottom: prismic.KeyTextField;
 
-  /**
-   * Width field in *BannerWithCalendar → Calendar Only → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.calendarOnly.primary.width
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  width: prismic.KeyTextField;
+    /**
+     * Width field in *BannerWithCalendar → Calendar Only → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.calendarOnly.primary.width
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    width: prismic.KeyTextField;
 
-  /**
-   * Include cart field in *BannerWithCalendar → Calendar Only → Primary*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: false
-   * - **API ID Path**: banner_with_calendar.calendarOnly.primary.include_cart
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  include_cart: prismic.BooleanField;
+    /**
+     * Include cart field in *BannerWithCalendar → Calendar Only → Primary*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: false
+     * - **API ID Path**: banner_with_calendar.calendarOnly.primary.include_cart
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    include_cart: prismic.BooleanField;
 
-  /**
-   * Excluded dates field in *BannerWithCalendar → Calendar Only → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_calendar.calendarOnly.primary.excluded_dates[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  excluded_dates: prismic.GroupField<Simplify<BannerWithCalendarSliceCalendarOnlyPrimaryExcludedDatesItem>>;
+    /**
+     * Excluded dates field in *BannerWithCalendar → Calendar Only → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_calendar.calendarOnly.primary.excluded_dates[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    excluded_dates: prismic.GroupField<Simplify<BannerWithCalendarSliceCalendarOnlyPrimaryExcludedDatesItem>>;
 }
 
 /**
@@ -1692,9 +1688,9 @@ export interface BannerWithCalendarSliceCalendarOnlyPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type BannerWithCalendarSliceCalendarOnly = prismic.SharedSliceVariation<
-  'calendarOnly',
-  Simplify<BannerWithCalendarSliceCalendarOnlyPrimary>,
-  never
+    'calendarOnly',
+    Simplify<BannerWithCalendarSliceCalendarOnlyPrimary>,
+    never
 >;
 
 /**
@@ -1715,45 +1711,45 @@ export type BannerWithCalendarSlice = prismic.SharedSlice<'banner_with_calendar'
  * Primary content in *BannerWithText → Default → Primary*
  */
 export interface BannerWithTextSliceDefaultPrimary {
-  /**
-   * Title bold field in *BannerWithText → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_text.default.primary.title_bold
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_bold: prismic.KeyTextField;
+    /**
+     * Title bold field in *BannerWithText → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_text.default.primary.title_bold
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_bold: prismic.KeyTextField;
 
-  /**
-   * Subtitle light field in *BannerWithText → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_text.default.primary.subtitle_light
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  subtitle_light: prismic.KeyTextField;
+    /**
+     * Subtitle light field in *BannerWithText → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_text.default.primary.subtitle_light
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    subtitle_light: prismic.KeyTextField;
 
-  /**
-   * Description field in *BannerWithText → Default → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_text.default.primary.description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * Description field in *BannerWithText → Default → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_text.default.primary.description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * Image  field in *BannerWithText → Default → Primary*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: banner_with_text.default.primary.image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * Image  field in *BannerWithText → Default → Primary*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: banner_with_text.default.primary.image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 }
 
 /**
@@ -1764,9 +1760,9 @@ export interface BannerWithTextSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type BannerWithTextSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<BannerWithTextSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<BannerWithTextSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -1787,91 +1783,91 @@ export type BannerWithTextSlice = prismic.SharedSlice<'banner_with_text', Banner
  * Item in *BillingForm → Default → Primary → Form field*
  */
 export interface BillingFormSliceDefaultPrimaryFormFieldItem {
-  /**
-   * Label field in *BillingForm → Default → Primary → Form field*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: billing_form.default.primary.form_field[].label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  label: prismic.KeyTextField;
+    /**
+     * Label field in *BillingForm → Default → Primary → Form field*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: billing_form.default.primary.form_field[].label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    label: prismic.KeyTextField;
 
-  /**
-   * Field type field in *BillingForm → Default → Primary → Form field*
-   *
-   * - **Field Type**: Select
-   * - **Placeholder**: *None*
-   * - **API ID Path**: billing_form.default.primary.form_field[].field_type
-   * - **Documentation**: https://prismic.io/docs/field#select
-   */
-  field_type: prismic.SelectField<'text' | 'long text' | 'email' | 'phone' | 'checkbox'>;
+    /**
+     * Field type field in *BillingForm → Default → Primary → Form field*
+     *
+     * - **Field Type**: Select
+     * - **Placeholder**: *None*
+     * - **API ID Path**: billing_form.default.primary.form_field[].field_type
+     * - **Documentation**: https://prismic.io/docs/field#select
+     */
+    field_type: prismic.SelectField<'text' | 'long text' | 'email' | 'phone' | 'checkbox'>;
 
-  /**
-   * Link to pdf field in *BillingForm → Default → Primary → Form field*
-   *
-   * - **Field Type**: Link to Media
-   * - **Placeholder**: *None*
-   * - **API ID Path**: billing_form.default.primary.form_field[].link_to_pdf
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link_to_pdf: prismic.LinkToMediaField;
+    /**
+     * Link to pdf field in *BillingForm → Default → Primary → Form field*
+     *
+     * - **Field Type**: Link to Media
+     * - **Placeholder**: *None*
+     * - **API ID Path**: billing_form.default.primary.form_field[].link_to_pdf
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link_to_pdf: prismic.LinkToMediaField;
 
-  /**
-   * Required field in *BillingForm → Default → Primary → Form field*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: false
-   * - **API ID Path**: billing_form.default.primary.form_field[].required
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  required: prismic.BooleanField;
+    /**
+     * Required field in *BillingForm → Default → Primary → Form field*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: false
+     * - **API ID Path**: billing_form.default.primary.form_field[].required
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    required: prismic.BooleanField;
 
-  /**
-   * Field name field in *BillingForm → Default → Primary → Form field*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: billing_form.default.primary.form_field[].field_name
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  field_name: prismic.KeyTextField;
+    /**
+     * Field name field in *BillingForm → Default → Primary → Form field*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: billing_form.default.primary.form_field[].field_name
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    field_name: prismic.KeyTextField;
 }
 
 /**
  * Primary content in *BillingForm → Default → Primary*
  */
 export interface BillingFormSliceDefaultPrimary {
-  /**
-   * Title bold field in *BillingForm → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: billing_form.default.primary.title_bold
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_bold: prismic.KeyTextField;
+    /**
+     * Title bold field in *BillingForm → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: billing_form.default.primary.title_bold
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_bold: prismic.KeyTextField;
 
-  /**
-   * Form field field in *BillingForm → Default → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: billing_form.default.primary.form_field[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  form_field: prismic.GroupField<Simplify<BillingFormSliceDefaultPrimaryFormFieldItem>>;
+    /**
+     * Form field field in *BillingForm → Default → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: billing_form.default.primary.form_field[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    form_field: prismic.GroupField<Simplify<BillingFormSliceDefaultPrimaryFormFieldItem>>;
 
-  /**
-   * Submit button label field in *BillingForm → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: billing_form.default.primary.submit_button_label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  submit_button_label: prismic.KeyTextField;
+    /**
+     * Submit button label field in *BillingForm → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: billing_form.default.primary.submit_button_label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    submit_button_label: prismic.KeyTextField;
 }
 
 /**
@@ -1882,9 +1878,9 @@ export interface BillingFormSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type BillingFormSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<BillingFormSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<BillingFormSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -1905,15 +1901,15 @@ export type BillingFormSlice = prismic.SharedSlice<'billing_form', BillingFormSl
  * Primary content in *BlockTextCentered → Default → Primary*
  */
 export interface BlockTextCenteredSliceDefaultPrimary {
-  /**
-   * Text field in *BlockTextCentered → Default → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: block_text_centered.default.primary.text
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  text: prismic.RichTextField;
+    /**
+     * Text field in *BlockTextCentered → Default → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: block_text_centered.default.primary.text
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    text: prismic.RichTextField;
 }
 
 /**
@@ -1924,9 +1920,9 @@ export interface BlockTextCenteredSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type BlockTextCenteredSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<BlockTextCenteredSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<BlockTextCenteredSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -1947,160 +1943,170 @@ export type BlockTextCenteredSlice = prismic.SharedSlice<'block_text_centered', 
  * Item in *ClickAndCollectGrid → Default → Primary → Product*
  */
 export interface ClickAndCollectGridSliceDefaultPrimaryProductItem {
-  /**
-   * Image field in *ClickAndCollectGrid → Default → Primary → Product*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[].image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * Image field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 
-  /**
-   * Image2 field in *ClickAndCollectGrid → Default → Primary → Product*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[].image2
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image2: prismic.ImageField<never>;
+    /**
+     * Image2 field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].image2
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image2: prismic.ImageField<never>;
 
-  /**
-   * Product name field in *ClickAndCollectGrid → Default → Primary → Product*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_name
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  product_name: prismic.KeyTextField;
+    /**
+     * Product name field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_name
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    product_name: prismic.KeyTextField;
 
-  /**
-   * Product price field in *ClickAndCollectGrid → Default → Primary → Product*
-   *
-   * - **Field Type**: Number
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_price
-   * - **Documentation**: https://prismic.io/docs/field#number
-   */
-  product_price: prismic.NumberField;
+    /**
+     * Product price field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Number
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_price
+     * - **Documentation**: https://prismic.io/docs/field#number
+     */
+    product_price: prismic.NumberField;
 
-  /**
-   * Product description field in *ClickAndCollectGrid → Default → Primary → Product*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  product_description: prismic.RichTextField;
+    /**
+     * Product description field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    product_description: prismic.RichTextField;
 
-  /**
-   * Product allergens field in *ClickAndCollectGrid → Default → Primary → Product*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_allergens
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  product_allergens: prismic.KeyTextField;
+    /**
+     * Product allergens field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_allergens
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    product_allergens: prismic.KeyTextField;
 
-  /**
-   * Product id field in *ClickAndCollectGrid → Default → Primary → Product*
-   *
-   * - **Field Type**: Number
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_id
-   * - **Documentation**: https://prismic.io/docs/field#number
-   */
-  product_id: prismic.NumberField;
+    /**
+     * Product id field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Number
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_id
+     * - **Documentation**: https://prismic.io/docs/field#number
+     */
+    product_id: prismic.NumberField;
 
-  /**
-   * Product min quantity field in *ClickAndCollectGrid → Default → Primary → Product*
-   *
-   * - **Field Type**: Number
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_min_quantity
-   * - **Documentation**: https://prismic.io/docs/field#number
-   */
-  product_min_quantity: prismic.NumberField;
+    /**
+     * Product min quantity field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Number
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_min_quantity
+     * - **Documentation**: https://prismic.io/docs/field#number
+     */
+    product_min_quantity: prismic.NumberField;
 
-  /**
-   * Product max quantity field in *ClickAndCollectGrid → Default → Primary → Product*
-   *
-   * - **Field Type**: Number
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_max_quantity
-   * - **Documentation**: https://prismic.io/docs/field#number
-   */
-  product_max_quantity: prismic.NumberField;
+    /**
+     * Product max quantity field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Number
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].product_max_quantity
+     * - **Documentation**: https://prismic.io/docs/field#number
+     */
+    product_max_quantity: prismic.NumberField;
 
-  /**
-   * Linked products ids field in *ClickAndCollectGrid → Default → Primary → Product*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[].linked_products_ids
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  linked_products_ids: prismic.KeyTextField;
+    /**
+     * Linked products ids field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].linked_products_ids
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    linked_products_ids: prismic.KeyTextField;
 
-  /**
-   * Orderable from field in *ClickAndCollectGrid → Default → Primary → Product*
-   *
-   * - **Field Type**: Date
-   * - **Placeholder**: Premier jour de retrait possible (inclus)
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[].orderable_from
-   * - **Documentation**: https://prismic.io/docs/field#date
-   */
-  orderable_from: prismic.DateField;
+    /**
+     * Orderable from field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Date
+     * - **Placeholder**: Premier jour de retrait possible (inclus)
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].orderable_from
+     * - **Documentation**: https://prismic.io/docs/field#date
+     */
+    orderable_from: prismic.DateField;
 
-  /**
-   * Orderable to field in *ClickAndCollectGrid → Default → Primary → Product*
-   *
-   * - **Field Type**: Date
-   * - **Placeholder**: Dernier jour de retrait possible (inclus)
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[].orderable_to
-   * - **Documentation**: https://prismic.io/docs/field#date
-   */
-  orderable_to: prismic.DateField;
+    /**
+     * Orderable to field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Date
+     * - **Placeholder**: Dernier jour de retrait possible (inclus)
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].orderable_to
+     * - **Documentation**: https://prismic.io/docs/field#date
+     */
+    orderable_to: prismic.DateField;
+
+    /**
+     * Preparation days field in *ClickAndCollectGrid → Default → Primary → Product*
+     *
+     * - **Field Type**: Number
+     * - **Placeholder**: Jours de préparation avant retrait (ex. 2 : commandé le 17, retrait dès le 19)
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[].preparation_days
+     * - **Documentation**: https://prismic.io/docs/field#number
+     */
+    preparation_days: prismic.NumberField;
 }
 
 /**
  * Primary content in *ClickAndCollectGrid → Default → Primary*
  */
 export interface ClickAndCollectGridSliceDefaultPrimary {
-  /**
-   * Grid title bold field in *ClickAndCollectGrid → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.grid_title_bold
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  grid_title_bold: prismic.KeyTextField;
+    /**
+     * Grid title bold field in *ClickAndCollectGrid → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.grid_title_bold
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    grid_title_bold: prismic.KeyTextField;
 
-  /**
-   * Number per row field in *ClickAndCollectGrid → Default → Primary*
-   *
-   * - **Field Type**: Number
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.number_per_row
-   * - **Documentation**: https://prismic.io/docs/field#number
-   */
-  number_per_row: prismic.NumberField;
+    /**
+     * Number per row field in *ClickAndCollectGrid → Default → Primary*
+     *
+     * - **Field Type**: Number
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.number_per_row
+     * - **Documentation**: https://prismic.io/docs/field#number
+     */
+    number_per_row: prismic.NumberField;
 
-  /**
-   * Product field in *ClickAndCollectGrid → Default → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: click_and_collect_grid.default.primary.product[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  product: prismic.GroupField<Simplify<ClickAndCollectGridSliceDefaultPrimaryProductItem>>;
+    /**
+     * Product field in *ClickAndCollectGrid → Default → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: click_and_collect_grid.default.primary.product[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    product: prismic.GroupField<Simplify<ClickAndCollectGridSliceDefaultPrimaryProductItem>>;
 }
 
 /**
@@ -2111,9 +2117,9 @@ export interface ClickAndCollectGridSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type ClickAndCollectGridSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<ClickAndCollectGridSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<ClickAndCollectGridSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -2134,40 +2140,40 @@ export type ClickAndCollectGridSlice = prismic.SharedSlice<'click_and_collect_gr
  * Item in *CtaRow → Default → Primary → CTA group*
  */
 export interface CtaRowSliceDefaultPrimaryCtaGroupItem {
-  /**
-   * CTA link field in *CtaRow → Default → Primary → CTA group*
-   *
-   * - **Field Type**: Link to Media
-   * - **Placeholder**: *None*
-   * - **API ID Path**: cta_row.default.primary.cta_group[].cta_link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  cta_link: prismic.LinkToMediaField;
+    /**
+     * CTA link field in *CtaRow → Default → Primary → CTA group*
+     *
+     * - **Field Type**: Link to Media
+     * - **Placeholder**: *None*
+     * - **API ID Path**: cta_row.default.primary.cta_group[].cta_link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    cta_link: prismic.LinkToMediaField;
 
-  /**
-   * CTA text field in *CtaRow → Default → Primary → CTA group*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: cta_row.default.primary.cta_group[].cta_text
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  cta_text: prismic.KeyTextField;
+    /**
+     * CTA text field in *CtaRow → Default → Primary → CTA group*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: cta_row.default.primary.cta_group[].cta_text
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    cta_text: prismic.KeyTextField;
 }
 
 /**
  * Primary content in *CtaRow → Default → Primary*
  */
 export interface CtaRowSliceDefaultPrimary {
-  /**
-   * CTA group field in *CtaRow → Default → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: cta_row.default.primary.cta_group[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  cta_group: prismic.GroupField<Simplify<CtaRowSliceDefaultPrimaryCtaGroupItem>>;
+    /**
+     * CTA group field in *CtaRow → Default → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: cta_row.default.primary.cta_group[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    cta_group: prismic.GroupField<Simplify<CtaRowSliceDefaultPrimaryCtaGroupItem>>;
 }
 
 /**
@@ -2197,60 +2203,60 @@ export type CtaRowSlice = prismic.SharedSlice<'cta_row', CtaRowSliceVariation>;
  * Item in *CustomerLogos → Default → Primary → logos*
  */
 export interface CustomerLogosSliceDefaultPrimaryLogosItem {
-  /**
-   * image field in *CustomerLogos → Default → Primary → logos*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: customer_logos.default.primary.logos[].image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * image field in *CustomerLogos → Default → Primary → logos*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: customer_logos.default.primary.logos[].image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 
-  /**
-   * link field in *CustomerLogos → Default → Primary → logos*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: customer_logos.default.primary.logos[].link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * link field in *CustomerLogos → Default → Primary → logos*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: customer_logos.default.primary.logos[].link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 }
 
 /**
  * Primary content in *CustomerLogos → Default → Primary*
  */
 export interface CustomerLogosSliceDefaultPrimary {
-  /**
-   * Title light field in *CustomerLogos → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: customer_logos.default.primary.title_light
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_light: prismic.KeyTextField;
+    /**
+     * Title light field in *CustomerLogos → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: customer_logos.default.primary.title_light
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_light: prismic.KeyTextField;
 
-  /**
-   * Title bold field in *CustomerLogos → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: customer_logos.default.primary.title_bold
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_bold: prismic.KeyTextField;
+    /**
+     * Title bold field in *CustomerLogos → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: customer_logos.default.primary.title_bold
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_bold: prismic.KeyTextField;
 
-  /**
-   * logos field in *CustomerLogos → Default → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: customer_logos.default.primary.logos[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  logos: prismic.GroupField<Simplify<CustomerLogosSliceDefaultPrimaryLogosItem>>;
+    /**
+     * logos field in *CustomerLogos → Default → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: customer_logos.default.primary.logos[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    logos: prismic.GroupField<Simplify<CustomerLogosSliceDefaultPrimaryLogosItem>>;
 }
 
 /**
@@ -2261,9 +2267,9 @@ export interface CustomerLogosSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type CustomerLogosSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<CustomerLogosSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<CustomerLogosSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -2284,25 +2290,25 @@ export type CustomerLogosSlice = prismic.SharedSlice<'customer_logos', CustomerL
  * Primary content in *Divider → Default → Primary*
  */
 export interface DividerSliceDefaultPrimary {
-  /**
-   * Divider color field in *Divider → Default → Primary*
-   *
-   * - **Field Type**: Color
-   * - **Placeholder**: *None*
-   * - **API ID Path**: divider.default.primary.divider_color
-   * - **Documentation**: https://prismic.io/docs/field#color
-   */
-  divider_color: prismic.ColorField;
+    /**
+     * Divider color field in *Divider → Default → Primary*
+     *
+     * - **Field Type**: Color
+     * - **Placeholder**: *None*
+     * - **API ID Path**: divider.default.primary.divider_color
+     * - **Documentation**: https://prismic.io/docs/field#color
+     */
+    divider_color: prismic.ColorField;
 
-  /**
-   * Divider height field in *Divider → Default → Primary*
-   *
-   * - **Field Type**: Number
-   * - **Placeholder**: *None*
-   * - **API ID Path**: divider.default.primary.divider_height
-   * - **Documentation**: https://prismic.io/docs/field#number
-   */
-  divider_height: prismic.NumberField;
+    /**
+     * Divider height field in *Divider → Default → Primary*
+     *
+     * - **Field Type**: Number
+     * - **Placeholder**: *None*
+     * - **API ID Path**: divider.default.primary.divider_height
+     * - **Documentation**: https://prismic.io/docs/field#number
+     */
+    divider_height: prismic.NumberField;
 }
 
 /**
@@ -2332,51 +2338,51 @@ export type DividerSlice = prismic.SharedSlice<'divider', DividerSliceVariation>
  * Item in *FeatureGrid → Default → Primary → feature*
  */
 export interface FeatureGridSliceDefaultPrimaryFeatureItem {
-  /**
-   * image field in *FeatureGrid → Default → Primary → feature*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: feature_grid.default.primary.feature[].image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * image field in *FeatureGrid → Default → Primary → feature*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: feature_grid.default.primary.feature[].image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 
-  /**
-   * text field in *FeatureGrid → Default → Primary → feature*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: feature_grid.default.primary.feature[].text
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  text: prismic.RichTextField;
+    /**
+     * text field in *FeatureGrid → Default → Primary → feature*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: feature_grid.default.primary.feature[].text
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    text: prismic.RichTextField;
 
-  /**
-   * image left field in *FeatureGrid → Default → Primary → feature*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: true
-   * - **API ID Path**: feature_grid.default.primary.feature[].image_left
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  image_left: prismic.BooleanField;
+    /**
+     * image left field in *FeatureGrid → Default → Primary → feature*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: true
+     * - **API ID Path**: feature_grid.default.primary.feature[].image_left
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    image_left: prismic.BooleanField;
 }
 
 /**
  * Primary content in *FeatureGrid → Default → Primary*
  */
 export interface FeatureGridSliceDefaultPrimary {
-  /**
-   * feature field in *FeatureGrid → Default → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: feature_grid.default.primary.feature[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  feature: prismic.GroupField<Simplify<FeatureGridSliceDefaultPrimaryFeatureItem>>;
+    /**
+     * feature field in *FeatureGrid → Default → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: feature_grid.default.primary.feature[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    feature: prismic.GroupField<Simplify<FeatureGridSliceDefaultPrimaryFeatureItem>>;
 }
 
 /**
@@ -2387,9 +2393,9 @@ export interface FeatureGridSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type FeatureGridSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<FeatureGridSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<FeatureGridSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -2410,141 +2416,141 @@ export type FeatureGridSlice = prismic.SharedSlice<'feature_grid', FeatureGridSl
  * Item in *Form → Default → Primary → Form field*
  */
 export interface FormSliceDefaultPrimaryFormFieldItem {
-  /**
-   * Label field in *Form → Default → Primary → Form field*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: form.default.primary.form_field[].label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  label: prismic.KeyTextField;
+    /**
+     * Label field in *Form → Default → Primary → Form field*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: form.default.primary.form_field[].label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    label: prismic.KeyTextField;
 
-  /**
-   * Field type field in *Form → Default → Primary → Form field*
-   *
-   * - **Field Type**: Select
-   * - **Placeholder**: *None*
-   * - **API ID Path**: form.default.primary.form_field[].field_type
-   * - **Documentation**: https://prismic.io/docs/field#select
-   */
-  field_type: prismic.SelectField<'text' | 'long text' | 'email' | 'phone' | 'checkbox'>;
+    /**
+     * Field type field in *Form → Default → Primary → Form field*
+     *
+     * - **Field Type**: Select
+     * - **Placeholder**: *None*
+     * - **API ID Path**: form.default.primary.form_field[].field_type
+     * - **Documentation**: https://prismic.io/docs/field#select
+     */
+    field_type: prismic.SelectField<'text' | 'long text' | 'email' | 'phone' | 'checkbox'>;
 
-  /**
-   * Link to PDF field in *Form → Default → Primary → Form field*
-   *
-   * - **Field Type**: Link to Media
-   * - **Placeholder**: *None*
-   * - **API ID Path**: form.default.primary.form_field[].link_to_pdf
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link_to_pdf: prismic.LinkToMediaField;
+    /**
+     * Link to PDF field in *Form → Default → Primary → Form field*
+     *
+     * - **Field Type**: Link to Media
+     * - **Placeholder**: *None*
+     * - **API ID Path**: form.default.primary.form_field[].link_to_pdf
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link_to_pdf: prismic.LinkToMediaField;
 
-  /**
-   * Required field in *Form → Default → Primary → Form field*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: false
-   * - **API ID Path**: form.default.primary.form_field[].required
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  required: prismic.BooleanField;
+    /**
+     * Required field in *Form → Default → Primary → Form field*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: false
+     * - **API ID Path**: form.default.primary.form_field[].required
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    required: prismic.BooleanField;
 
-  /**
-   * Field name field in *Form → Default → Primary → Form field*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: form.default.primary.form_field[].field_name
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  field_name: prismic.KeyTextField;
+    /**
+     * Field name field in *Form → Default → Primary → Form field*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: form.default.primary.form_field[].field_name
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    field_name: prismic.KeyTextField;
 }
 
 /**
  * Primary content in *Form → Default → Primary*
  */
 export interface FormSliceDefaultPrimary {
-  /**
-   * Title field in *Form → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: form.default.primary.title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title field in *Form → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: form.default.primary.title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Description field in *Form → Default → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: form.default.primary.description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * Description field in *Form → Default → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: form.default.primary.description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * Form field field in *Form → Default → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: form.default.primary.form_field[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  form_field: prismic.GroupField<Simplify<FormSliceDefaultPrimaryFormFieldItem>>;
+    /**
+     * Form field field in *Form → Default → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: form.default.primary.form_field[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    form_field: prismic.GroupField<Simplify<FormSliceDefaultPrimaryFormFieldItem>>;
 
-  /**
-   * Submit button label field in *Form → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: form.default.primary.submit_button_label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  submit_button_label: prismic.KeyTextField;
+    /**
+     * Submit button label field in *Form → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: form.default.primary.submit_button_label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    submit_button_label: prismic.KeyTextField;
 
-  /**
-   * Sender email field in *Form → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: form.default.primary.sender_email
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  sender_email: prismic.KeyTextField;
+    /**
+     * Sender email field in *Form → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: form.default.primary.sender_email
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    sender_email: prismic.KeyTextField;
 
-  /**
-   * Receiver email field in *Form → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: form.default.primary.receiver_email
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  receiver_email: prismic.KeyTextField;
+    /**
+     * Receiver email field in *Form → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: form.default.primary.receiver_email
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    receiver_email: prismic.KeyTextField;
 
-  /**
-   * Success message field in *Form → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: form.default.primary.success_message
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  success_message: prismic.KeyTextField;
+    /**
+     * Success message field in *Form → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: form.default.primary.success_message
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    success_message: prismic.KeyTextField;
 
-  /**
-   * Error message field in *Form → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: form.default.primary.error_message
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  error_message: prismic.KeyTextField;
+    /**
+     * Error message field in *Form → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: form.default.primary.error_message
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    error_message: prismic.KeyTextField;
 }
 
 /**
@@ -2574,110 +2580,110 @@ export type FormSlice = prismic.SharedSlice<'form', FormSliceVariation>;
  * Item in *ImageCardWithCta → Default → Primary → Image Card*
  */
 export interface ImageCardWithCtaSliceDefaultPrimaryImageCardItem {
-  /**
-   * Image field in *ImageCardWithCta → Default → Primary → Image Card*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_card_with_cta.default.primary.image_card[].image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * Image field in *ImageCardWithCta → Default → Primary → Image Card*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_card_with_cta.default.primary.image_card[].image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 
-  /**
-   * Title field in *ImageCardWithCta → Default → Primary → Image Card*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_card_with_cta.default.primary.image_card[].title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title field in *ImageCardWithCta → Default → Primary → Image Card*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_card_with_cta.default.primary.image_card[].title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Location field in *ImageCardWithCta → Default → Primary → Image Card*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_card_with_cta.default.primary.image_card[].location
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  location: prismic.KeyTextField;
+    /**
+     * Location field in *ImageCardWithCta → Default → Primary → Image Card*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_card_with_cta.default.primary.image_card[].location
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    location: prismic.KeyTextField;
 
-  /**
-   * Description field in *ImageCardWithCta → Default → Primary → Image Card*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_card_with_cta.default.primary.image_card[].description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * Description field in *ImageCardWithCta → Default → Primary → Image Card*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_card_with_cta.default.primary.image_card[].description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * Link field in *ImageCardWithCta → Default → Primary → Image Card*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_card_with_cta.default.primary.image_card[].link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *ImageCardWithCta → Default → Primary → Image Card*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_card_with_cta.default.primary.image_card[].link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 
-  /**
-   * Link label field in *ImageCardWithCta → Default → Primary → Image Card*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_card_with_cta.default.primary.image_card[].link_label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  link_label: prismic.KeyTextField;
+    /**
+     * Link label field in *ImageCardWithCta → Default → Primary → Image Card*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_card_with_cta.default.primary.image_card[].link_label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    link_label: prismic.KeyTextField;
 }
 
 /**
  * Primary content in *ImageCardWithCta → Default → Primary*
  */
 export interface ImageCardWithCtaSliceDefaultPrimary {
-  /**
-   * Title light field in *ImageCardWithCta → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_card_with_cta.default.primary.title_light
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_light: prismic.KeyTextField;
+    /**
+     * Title light field in *ImageCardWithCta → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_card_with_cta.default.primary.title_light
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_light: prismic.KeyTextField;
 
-  /**
-   * Title bold field in *ImageCardWithCta → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_card_with_cta.default.primary.title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title bold field in *ImageCardWithCta → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_card_with_cta.default.primary.title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Image Card field in *ImageCardWithCta → Default → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_card_with_cta.default.primary.image_card[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  image_card: prismic.GroupField<Simplify<ImageCardWithCtaSliceDefaultPrimaryImageCardItem>>;
+    /**
+     * Image Card field in *ImageCardWithCta → Default → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_card_with_cta.default.primary.image_card[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    image_card: prismic.GroupField<Simplify<ImageCardWithCtaSliceDefaultPrimaryImageCardItem>>;
 
-  /**
-   * Number per row field in *ImageCardWithCta → Default → Primary*
-   *
-   * - **Field Type**: Number
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_card_with_cta.default.primary.number_per_row
-   * - **Documentation**: https://prismic.io/docs/field#number
-   */
-  number_per_row: prismic.NumberField;
+    /**
+     * Number per row field in *ImageCardWithCta → Default → Primary*
+     *
+     * - **Field Type**: Number
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_card_with_cta.default.primary.number_per_row
+     * - **Documentation**: https://prismic.io/docs/field#number
+     */
+    number_per_row: prismic.NumberField;
 }
 
 /**
@@ -2688,9 +2694,9 @@ export interface ImageCardWithCtaSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type ImageCardWithCtaSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<ImageCardWithCtaSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<ImageCardWithCtaSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -2711,146 +2717,146 @@ export type ImageCardWithCtaSlice = prismic.SharedSlice<'image_card_with_cta', I
  * Item in *ImageGrid → Title and CTA → Primary → Images*
  */
 export interface ImageGridSliceDefaultPrimaryImagesItem {
-  /**
-   * image field in *ImageGrid → Title and CTA → Primary → Images*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.default.primary.images[].image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * image field in *ImageGrid → Title and CTA → Primary → Images*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.default.primary.images[].image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 }
 
 /**
  * Item in *ImageGrid → Images only BG yellow → Primary → Images*
  */
 export interface ImageGridSliceImagesOnlyPrimaryImagesItem {
-  /**
-   * Image field in *ImageGrid → Images only BG yellow → Primary → Images*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.imagesOnly.primary.images[].image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * Image field in *ImageGrid → Images only BG yellow → Primary → Images*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.imagesOnly.primary.images[].image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 }
 
 /**
  * Item in *ImageGrid → Images only BG yellow → Primary → CTA*
  */
 export interface ImageGridSliceImagesOnlyPrimaryCtaItem {
-  /**
-   * Link field in *ImageGrid → Images only BG yellow → Primary → CTA*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.imagesOnly.primary.cta[].link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *ImageGrid → Images only BG yellow → Primary → CTA*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.imagesOnly.primary.cta[].link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 
-  /**
-   * Link label field in *ImageGrid → Images only BG yellow → Primary → CTA*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.imagesOnly.primary.cta[].link_label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  link_label: prismic.KeyTextField;
+    /**
+     * Link label field in *ImageGrid → Images only BG yellow → Primary → CTA*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.imagesOnly.primary.cta[].link_label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    link_label: prismic.KeyTextField;
 }
 
 /**
  * Item in *ImageGrid → Images only BG white → Primary → Images*
  */
 export interface ImageGridSliceImagesOnlyBgWhitePrimaryImagesItem {
-  /**
-   * Image field in *ImageGrid → Images only BG white → Primary → Images*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.imagesOnlyBgWhite.primary.images[].image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * Image field in *ImageGrid → Images only BG white → Primary → Images*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.imagesOnlyBgWhite.primary.images[].image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 }
 
 /**
  * Primary content in *ImageGrid → Title and CTA → Primary*
  */
 export interface ImageGridSliceDefaultPrimary {
-  /**
-   * Title light field in *ImageGrid → Title and CTA → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.default.primary.title_light
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_light: prismic.KeyTextField;
+    /**
+     * Title light field in *ImageGrid → Title and CTA → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.default.primary.title_light
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_light: prismic.KeyTextField;
 
-  /**
-   * Title bold field in *ImageGrid → Title and CTA → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.default.primary.title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title bold field in *ImageGrid → Title and CTA → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.default.primary.title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Images field in *ImageGrid → Title and CTA → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.default.primary.images[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  images: prismic.GroupField<Simplify<ImageGridSliceDefaultPrimaryImagesItem>>;
+    /**
+     * Images field in *ImageGrid → Title and CTA → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.default.primary.images[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    images: prismic.GroupField<Simplify<ImageGridSliceDefaultPrimaryImagesItem>>;
 
-  /**
-   * Link field in *ImageGrid → Title and CTA → Primary*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.default.primary.link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *ImageGrid → Title and CTA → Primary*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.default.primary.link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 
-  /**
-   * Link label field in *ImageGrid → Title and CTA → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.default.primary.link_label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  link_label: prismic.KeyTextField;
+    /**
+     * Link label field in *ImageGrid → Title and CTA → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.default.primary.link_label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    link_label: prismic.KeyTextField;
 
-  /**
-   * Number per row field in *ImageGrid → Title and CTA → Primary*
-   *
-   * - **Field Type**: Number
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.default.primary.number_per_row
-   * - **Documentation**: https://prismic.io/docs/field#number
-   */
-  number_per_row: prismic.NumberField;
+    /**
+     * Number per row field in *ImageGrid → Title and CTA → Primary*
+     *
+     * - **Field Type**: Number
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.default.primary.number_per_row
+     * - **Documentation**: https://prismic.io/docs/field#number
+     */
+    number_per_row: prismic.NumberField;
 
-  /**
-   * Slider on small screen field in *ImageGrid → Title and CTA → Primary*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: true
-   * - **API ID Path**: image_grid.default.primary.slider_on_small_screen
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  slider_on_small_screen: prismic.BooleanField;
+    /**
+     * Slider on small screen field in *ImageGrid → Title and CTA → Primary*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: true
+     * - **API ID Path**: image_grid.default.primary.slider_on_small_screen
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    slider_on_small_screen: prismic.BooleanField;
 }
 
 /**
@@ -2861,55 +2867,55 @@ export interface ImageGridSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type ImageGridSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<ImageGridSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<ImageGridSliceDefaultPrimary>,
+    never
 >;
 
 /**
  * Primary content in *ImageGrid → Images only BG yellow → Primary*
  */
 export interface ImageGridSliceImagesOnlyPrimary {
-  /**
-   * Number per row field in *ImageGrid → Images only BG yellow → Primary*
-   *
-   * - **Field Type**: Number
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.imagesOnly.primary.number_per_row
-   * - **Documentation**: https://prismic.io/docs/field#number
-   */
-  number_per_row: prismic.NumberField;
+    /**
+     * Number per row field in *ImageGrid → Images only BG yellow → Primary*
+     *
+     * - **Field Type**: Number
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.imagesOnly.primary.number_per_row
+     * - **Documentation**: https://prismic.io/docs/field#number
+     */
+    number_per_row: prismic.NumberField;
 
-  /**
-   * Images field in *ImageGrid → Images only BG yellow → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.imagesOnly.primary.images[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  images: prismic.GroupField<Simplify<ImageGridSliceImagesOnlyPrimaryImagesItem>>;
+    /**
+     * Images field in *ImageGrid → Images only BG yellow → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.imagesOnly.primary.images[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    images: prismic.GroupField<Simplify<ImageGridSliceImagesOnlyPrimaryImagesItem>>;
 
-  /**
-   * Slider on small screen field in *ImageGrid → Images only BG yellow → Primary*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: true
-   * - **API ID Path**: image_grid.imagesOnly.primary.slider_on_small_screen
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  slider_on_small_screen: prismic.BooleanField;
+    /**
+     * Slider on small screen field in *ImageGrid → Images only BG yellow → Primary*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: true
+     * - **API ID Path**: image_grid.imagesOnly.primary.slider_on_small_screen
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    slider_on_small_screen: prismic.BooleanField;
 
-  /**
-   * CTA field in *ImageGrid → Images only BG yellow → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.imagesOnly.primary.cta[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  cta: prismic.GroupField<Simplify<ImageGridSliceImagesOnlyPrimaryCtaItem>>;
+    /**
+     * CTA field in *ImageGrid → Images only BG yellow → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.imagesOnly.primary.cta[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    cta: prismic.GroupField<Simplify<ImageGridSliceImagesOnlyPrimaryCtaItem>>;
 }
 
 /**
@@ -2920,45 +2926,45 @@ export interface ImageGridSliceImagesOnlyPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type ImageGridSliceImagesOnly = prismic.SharedSliceVariation<
-  'imagesOnly',
-  Simplify<ImageGridSliceImagesOnlyPrimary>,
-  never
+    'imagesOnly',
+    Simplify<ImageGridSliceImagesOnlyPrimary>,
+    never
 >;
 
 /**
  * Primary content in *ImageGrid → Images only BG white → Primary*
  */
 export interface ImageGridSliceImagesOnlyBgWhitePrimary {
-  /**
-   * Number per row field in *ImageGrid → Images only BG white → Primary*
-   *
-   * - **Field Type**: Number
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.imagesOnlyBgWhite.primary.number_per_row
-   * - **Documentation**: https://prismic.io/docs/field#number
-   */
-  number_per_row: prismic.NumberField;
+    /**
+     * Number per row field in *ImageGrid → Images only BG white → Primary*
+     *
+     * - **Field Type**: Number
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.imagesOnlyBgWhite.primary.number_per_row
+     * - **Documentation**: https://prismic.io/docs/field#number
+     */
+    number_per_row: prismic.NumberField;
 
-  /**
-   * Images field in *ImageGrid → Images only BG white → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_grid.imagesOnlyBgWhite.primary.images[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  images: prismic.GroupField<Simplify<ImageGridSliceImagesOnlyBgWhitePrimaryImagesItem>>;
+    /**
+     * Images field in *ImageGrid → Images only BG white → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_grid.imagesOnlyBgWhite.primary.images[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    images: prismic.GroupField<Simplify<ImageGridSliceImagesOnlyBgWhitePrimaryImagesItem>>;
 
-  /**
-   * Slider on small screen field in *ImageGrid → Images only BG white → Primary*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: true
-   * - **API ID Path**: image_grid.imagesOnlyBgWhite.primary.slider_on_small_screen
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  slider_on_small_screen: prismic.BooleanField;
+    /**
+     * Slider on small screen field in *ImageGrid → Images only BG white → Primary*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: true
+     * - **API ID Path**: image_grid.imagesOnlyBgWhite.primary.slider_on_small_screen
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    slider_on_small_screen: prismic.BooleanField;
 }
 
 /**
@@ -2969,9 +2975,9 @@ export interface ImageGridSliceImagesOnlyBgWhitePrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type ImageGridSliceImagesOnlyBgWhite = prismic.SharedSliceVariation<
-  'imagesOnlyBgWhite',
-  Simplify<ImageGridSliceImagesOnlyBgWhitePrimary>,
-  never
+    'imagesOnlyBgWhite',
+    Simplify<ImageGridSliceImagesOnlyBgWhitePrimary>,
+    never
 >;
 
 /**
@@ -2992,136 +2998,136 @@ export type ImageGridSlice = prismic.SharedSlice<'image_grid', ImageGridSliceVar
  * Primary content in *ImageAndTextGrid → Image left → Primary*
  */
 export interface ImageLeftAndTextGridSliceDefaultPrimary {
-  /**
-   * Title light field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.default.primary.title_light
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_light: prismic.KeyTextField;
+    /**
+     * Title light field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.default.primary.title_light
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_light: prismic.KeyTextField;
 
-  /**
-   * Title bold field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.default.primary.title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title bold field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.default.primary.title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Description field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.default.primary.description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * Description field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.default.primary.description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * Image field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.default.primary.image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * Image field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.default.primary.image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 
-  /**
-   * Image 2 field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.default.primary.image_2
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image_2: prismic.ImageField<never>;
+    /**
+     * Image 2 field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.default.primary.image_2
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image_2: prismic.ImageField<never>;
 
-  /**
-   * Link field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.default.primary.link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.default.primary.link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 
-  /**
-   * Link label field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.default.primary.link_label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  link_label: prismic.KeyTextField;
+    /**
+     * Link label field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.default.primary.link_label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    link_label: prismic.KeyTextField;
 
-  /**
-   * Mobile Description top field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.default.primary.mobile_description_top
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  mobile_description_top: prismic.RichTextField;
+    /**
+     * Mobile Description top field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.default.primary.mobile_description_top
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    mobile_description_top: prismic.RichTextField;
 
-  /**
-   * Mobile description bottom field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.default.primary.mobile_description_bottom
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  mobile_description_bottom: prismic.RichTextField;
+    /**
+     * Mobile description bottom field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.default.primary.mobile_description_bottom
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    mobile_description_bottom: prismic.RichTextField;
 
-  /**
-   * background color field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Color
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.default.primary.background_color
-   * - **Documentation**: https://prismic.io/docs/field#color
-   */
-  background_color: prismic.ColorField;
+    /**
+     * background color field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Color
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.default.primary.background_color
+     * - **Documentation**: https://prismic.io/docs/field#color
+     */
+    background_color: prismic.ColorField;
 
-  /**
-   * Link2 field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.default.primary.link2
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link2: prismic.LinkField;
+    /**
+     * Link2 field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.default.primary.link2
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link2: prismic.LinkField;
 
-  /**
-   * Link2 label field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.default.primary.link2_label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  link2_label: prismic.KeyTextField;
+    /**
+     * Link2 label field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.default.primary.link2_label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    link2_label: prismic.KeyTextField;
 
-  /**
-   * link2_zenchef field in *ImageAndTextGrid → Image left → Primary*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: false
-   * - **API ID Path**: image_left_and_text_grid.default.primary.link2_zenchef
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  link2_zenchef: prismic.BooleanField;
+    /**
+     * link2_zenchef field in *ImageAndTextGrid → Image left → Primary*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: false
+     * - **API ID Path**: image_left_and_text_grid.default.primary.link2_zenchef
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    link2_zenchef: prismic.BooleanField;
 }
 
 /**
@@ -3132,145 +3138,145 @@ export interface ImageLeftAndTextGridSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type ImageLeftAndTextGridSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<ImageLeftAndTextGridSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<ImageLeftAndTextGridSliceDefaultPrimary>,
+    never
 >;
 
 /**
  * Primary content in *ImageAndTextGrid → Image right → Primary*
  */
 export interface ImageLeftAndTextGridSliceImageRightPrimary {
-  /**
-   * Title light field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.title_light
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_light: prismic.KeyTextField;
+    /**
+     * Title light field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.title_light
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_light: prismic.KeyTextField;
 
-  /**
-   * Title bold field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title bold field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Description field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * Description field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * Image field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * Image field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 
-  /**
-   * Image 2 field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.image_2
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image_2: prismic.ImageField<never>;
+    /**
+     * Image 2 field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.image_2
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image_2: prismic.ImageField<never>;
 
-  /**
-   * Link field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 
-  /**
-   * Link label field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.link_label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  link_label: prismic.KeyTextField;
+    /**
+     * Link label field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.link_label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    link_label: prismic.KeyTextField;
 
-  /**
-   * Mobile description top field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.mobile_description_top
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  mobile_description_top: prismic.RichTextField;
+    /**
+     * Mobile description top field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.mobile_description_top
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    mobile_description_top: prismic.RichTextField;
 
-  /**
-   * Mobile description bottom field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.mobile_description_bottom
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  mobile_description_bottom: prismic.RichTextField;
+    /**
+     * Mobile description bottom field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.mobile_description_bottom
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    mobile_description_bottom: prismic.RichTextField;
 
-  /**
-   * background color field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Color
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.background_color
-   * - **Documentation**: https://prismic.io/docs/field#color
-   */
-  background_color: prismic.ColorField;
+    /**
+     * background color field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Color
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.background_color
+     * - **Documentation**: https://prismic.io/docs/field#color
+     */
+    background_color: prismic.ColorField;
 
-  /**
-   * Link2 field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.link2
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link2: prismic.LinkField;
+    /**
+     * Link2 field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.link2
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link2: prismic.LinkField;
 
-  /**
-   * Link2 label field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.link2_label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  link2_label: prismic.KeyTextField;
+    /**
+     * Link2 label field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.link2_label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    link2_label: prismic.KeyTextField;
 
-  /**
-   * link2_zenchef field in *ImageAndTextGrid → Image right → Primary*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: false
-   * - **API ID Path**: image_left_and_text_grid.imageRight.primary.link2_zenchef
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  link2_zenchef: prismic.BooleanField;
+    /**
+     * link2_zenchef field in *ImageAndTextGrid → Image right → Primary*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: false
+     * - **API ID Path**: image_left_and_text_grid.imageRight.primary.link2_zenchef
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    link2_zenchef: prismic.BooleanField;
 }
 
 /**
@@ -3281,9 +3287,9 @@ export interface ImageLeftAndTextGridSliceImageRightPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type ImageLeftAndTextGridSliceImageRight = prismic.SharedSliceVariation<
-  'imageRight',
-  Simplify<ImageLeftAndTextGridSliceImageRightPrimary>,
-  never
+    'imageRight',
+    Simplify<ImageLeftAndTextGridSliceImageRightPrimary>,
+    never
 >;
 
 /**
@@ -3299,70 +3305,80 @@ type ImageLeftAndTextGridSliceVariation = ImageLeftAndTextGridSliceDefault | Ima
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type ImageLeftAndTextGridSlice = prismic.SharedSlice<
-  'image_left_and_text_grid',
-  ImageLeftAndTextGridSliceVariation
+    'image_left_and_text_grid',
+    ImageLeftAndTextGridSliceVariation
 >;
 
 /**
  * Item in *ImageSlider → Default → Primary → Images*
  */
 export interface ImageSliderSliceDefaultPrimaryImageItem {
-  /**
-   * Image field in *ImageSlider → Default → Primary → Images*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_slider.default.primary.image[].image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * Image field in *ImageSlider → Default → Primary → Images*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_slider.default.primary.image[].image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
+
+    /**
+     * Video field in *ImageSlider → Default → Primary → Images*
+     *
+     * - **Field Type**: Link to Media
+     * - **Placeholder**: Vidéo MP4 (remplace l'image, lue en boucle sans le son)
+     * - **API ID Path**: image_slider.default.primary.image[].video
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    video: prismic.LinkToMediaField;
 }
 
 /**
  * Primary content in *ImageSlider → Default → Primary*
  */
 export interface ImageSliderSliceDefaultPrimary {
-  /**
-   * Images field in *ImageSlider → Default → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_slider.default.primary.image[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  image: prismic.GroupField<Simplify<ImageSliderSliceDefaultPrimaryImageItem>>;
+    /**
+     * Images field in *ImageSlider → Default → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_slider.default.primary.image[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    image: prismic.GroupField<Simplify<ImageSliderSliceDefaultPrimaryImageItem>>;
 
-  /**
-   * Display buttons field in *ImageSlider → Default → Primary*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: false
-   * - **API ID Path**: image_slider.default.primary.display_buttons
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  display_buttons: prismic.BooleanField;
+    /**
+     * Display buttons field in *ImageSlider → Default → Primary*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: false
+     * - **API ID Path**: image_slider.default.primary.display_buttons
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    display_buttons: prismic.BooleanField;
 
-  /**
-   * Auto-slide delay (ms) field in *ImageSlider → Default → Primary*
-   *
-   * - **Field Type**: Number
-   * - **Placeholder**: Default is 5000
-   * - **API ID Path**: image_slider.default.primary.auto_slide_delay_ms
-   * - **Documentation**: https://prismic.io/docs/field#number
-   */
-  auto_slide_delay_ms: prismic.NumberField;
+    /**
+     * Auto-slide delay (ms) field in *ImageSlider → Default → Primary*
+     *
+     * - **Field Type**: Number
+     * - **Placeholder**: Default is 5000
+     * - **API ID Path**: image_slider.default.primary.auto_slide_delay_ms
+     * - **Documentation**: https://prismic.io/docs/field#number
+     */
+    auto_slide_delay_ms: prismic.NumberField;
 
-  /**
-   * Auto slide field in *ImageSlider → Default → Primary*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: false
-   * - **API ID Path**: image_slider.default.primary.auto_slide
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  auto_slide: prismic.BooleanField;
+    /**
+     * Auto slide field in *ImageSlider → Default → Primary*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: false
+     * - **API ID Path**: image_slider.default.primary.auto_slide
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    auto_slide: prismic.BooleanField;
 }
 
 /**
@@ -3373,9 +3389,9 @@ export interface ImageSliderSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type ImageSliderSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<ImageSliderSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<ImageSliderSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -3396,152 +3412,152 @@ export type ImageSliderSlice = prismic.SharedSlice<'image_slider', ImageSliderSl
  * Item in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
  */
 export interface ImageTextAndCtaGridLeftSliceDefaultPrimaryCardItem {
-  /**
-   * Title field in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[].title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title field in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[].title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Subtitle field in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[].subtitle
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  subtitle: prismic.KeyTextField;
+    /**
+     * Subtitle field in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[].subtitle
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    subtitle: prismic.KeyTextField;
 
-  /**
-   * Link field in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[].link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * Link field in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[].link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 
-  /**
-   * Link label field in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[].link_label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  link_label: prismic.KeyTextField;
+    /**
+     * Link label field in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[].link_label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    link_label: prismic.KeyTextField;
 
-  /**
-   * Link dark field in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: true
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[].link_dark
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  link_dark: prismic.BooleanField;
+    /**
+     * Link dark field in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: true
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[].link_dark
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    link_dark: prismic.BooleanField;
 
-  /**
-   * Link 2 zenchef field in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
-   *
-   * - **Field Type**: Boolean
-   * - **Placeholder**: *None*
-   * - **Default Value**: false
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[].link_2_zenchef
-   * - **Documentation**: https://prismic.io/docs/field#boolean
-   */
-  link_2_zenchef: prismic.BooleanField;
+    /**
+     * Link 2 zenchef field in *ImageTextAndCtaGridLeft → Image left → Primary → Card*
+     *
+     * - **Field Type**: Boolean
+     * - **Placeholder**: *None*
+     * - **Default Value**: false
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[].link_2_zenchef
+     * - **Documentation**: https://prismic.io/docs/field#boolean
+     */
+    link_2_zenchef: prismic.BooleanField;
 }
 
 /**
  * Primary content in *ImageTextAndCtaGridLeft → Image left → Primary*
  */
 export interface ImageTextAndCtaGridLeftSliceDefaultPrimary {
-  /**
-   * Title light field in *ImageTextAndCtaGridLeft → Image left → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.title_light
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_light: prismic.KeyTextField;
+    /**
+     * Title light field in *ImageTextAndCtaGridLeft → Image left → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.title_light
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_light: prismic.KeyTextField;
 
-  /**
-   * Title bold field in *ImageTextAndCtaGridLeft → Image left → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title bold field in *ImageTextAndCtaGridLeft → Image left → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Description field in *ImageTextAndCtaGridLeft → Image left → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * Description field in *ImageTextAndCtaGridLeft → Image left → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * Image field in *ImageTextAndCtaGridLeft → Image left → Primary*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * Image field in *ImageTextAndCtaGridLeft → Image left → Primary*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 
-  /**
-   * Image 2 field in *ImageTextAndCtaGridLeft → Image left → Primary*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.image_2
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image_2: prismic.ImageField<never>;
+    /**
+     * Image 2 field in *ImageTextAndCtaGridLeft → Image left → Primary*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.image_2
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image_2: prismic.ImageField<never>;
 
-  /**
-   * Card field in *ImageTextAndCtaGridLeft → Image left → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  card: prismic.GroupField<Simplify<ImageTextAndCtaGridLeftSliceDefaultPrimaryCardItem>>;
+    /**
+     * Card field in *ImageTextAndCtaGridLeft → Image left → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.card[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    card: prismic.GroupField<Simplify<ImageTextAndCtaGridLeftSliceDefaultPrimaryCardItem>>;
 
-  /**
-   * Mobile Description top field in *ImageTextAndCtaGridLeft → Image left → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.mobile_description_top
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  mobile_description_top: prismic.RichTextField;
+    /**
+     * Mobile Description top field in *ImageTextAndCtaGridLeft → Image left → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.mobile_description_top
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    mobile_description_top: prismic.RichTextField;
 
-  /**
-   * Mobile description bottom field in *ImageTextAndCtaGridLeft → Image left → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: image_text_and_cta_grid_left.default.primary.mobile_description_bottom
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  mobile_description_bottom: prismic.RichTextField;
+    /**
+     * Mobile description bottom field in *ImageTextAndCtaGridLeft → Image left → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: image_text_and_cta_grid_left.default.primary.mobile_description_bottom
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    mobile_description_bottom: prismic.RichTextField;
 }
 
 /**
@@ -3552,9 +3568,9 @@ export interface ImageTextAndCtaGridLeftSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type ImageTextAndCtaGridLeftSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<ImageTextAndCtaGridLeftSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<ImageTextAndCtaGridLeftSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -3570,78 +3586,78 @@ type ImageTextAndCtaGridLeftSliceVariation = ImageTextAndCtaGridLeftSliceDefault
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type ImageTextAndCtaGridLeftSlice = prismic.SharedSlice<
-  'image_text_and_cta_grid_left',
-  ImageTextAndCtaGridLeftSliceVariation
+    'image_text_and_cta_grid_left',
+    ImageTextAndCtaGridLeftSliceVariation
 >;
 
 /**
  * Item in *JobOffers → Default → Primary → Job*
  */
 export interface JobOffersSliceDefaultPrimaryJobItem {
-  /**
-   * Job title field in *JobOffers → Default → Primary → Job*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offers.default.primary.job[].job_title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  job_title: prismic.KeyTextField;
+    /**
+     * Job title field in *JobOffers → Default → Primary → Job*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offers.default.primary.job[].job_title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    job_title: prismic.KeyTextField;
 
-  /**
-   * Contract type field in *JobOffers → Default → Primary → Job*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offers.default.primary.job[].contract_type
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  contract_type: prismic.KeyTextField;
+    /**
+     * Contract type field in *JobOffers → Default → Primary → Job*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offers.default.primary.job[].contract_type
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    contract_type: prismic.KeyTextField;
 
-  /**
-   * Hiring date field in *JobOffers → Default → Primary → Job*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offers.default.primary.job[].hiring_date
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  hiring_date: prismic.KeyTextField;
+    /**
+     * Hiring date field in *JobOffers → Default → Primary → Job*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offers.default.primary.job[].hiring_date
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    hiring_date: prismic.KeyTextField;
 
-  /**
-   * Link to job page field in *JobOffers → Default → Primary → Job*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offers.default.primary.job[].link_to_job_page
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link_to_job_page: prismic.LinkField;
+    /**
+     * Link to job page field in *JobOffers → Default → Primary → Job*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offers.default.primary.job[].link_to_job_page
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link_to_job_page: prismic.LinkField;
 }
 
 /**
  * Primary content in *JobOffers → Default → Primary*
  */
 export interface JobOffersSliceDefaultPrimary {
-  /**
-   * Title field in *JobOffers → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offers.default.primary.title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title field in *JobOffers → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offers.default.primary.title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Job field in *JobOffers → Default → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_offers.default.primary.job[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  job: prismic.GroupField<Simplify<JobOffersSliceDefaultPrimaryJobItem>>;
+    /**
+     * Job field in *JobOffers → Default → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_offers.default.primary.job[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    job: prismic.GroupField<Simplify<JobOffersSliceDefaultPrimaryJobItem>>;
 }
 
 /**
@@ -3652,9 +3668,9 @@ export interface JobOffersSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type JobOffersSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<JobOffersSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<JobOffersSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -3675,115 +3691,115 @@ export type JobOffersSlice = prismic.SharedSlice<'job_offers', JobOffersSliceVar
  * Primary content in *JobSidebar → Default → Primary*
  */
 export interface JobSidebarSliceDefaultPrimary {
-  /**
-   * CTA title field in *JobSidebar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_sidebar.default.primary.cta_title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  cta_title: prismic.KeyTextField;
+    /**
+     * CTA title field in *JobSidebar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_sidebar.default.primary.cta_title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    cta_title: prismic.KeyTextField;
 
-  /**
-   * Summary title field in *JobSidebar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_sidebar.default.primary.summary_title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  summary_title: prismic.KeyTextField;
+    /**
+     * Summary title field in *JobSidebar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_sidebar.default.primary.summary_title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    summary_title: prismic.KeyTextField;
 
-  /**
-   * City field in *JobSidebar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_sidebar.default.primary.city
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  city: prismic.KeyTextField;
+    /**
+     * City field in *JobSidebar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_sidebar.default.primary.city
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    city: prismic.KeyTextField;
 
-  /**
-   * Contract type field in *JobSidebar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_sidebar.default.primary.contract_type
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  contract_type: prismic.KeyTextField;
+    /**
+     * Contract type field in *JobSidebar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_sidebar.default.primary.contract_type
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    contract_type: prismic.KeyTextField;
 
-  /**
-   * Published at field in *JobSidebar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_sidebar.default.primary.published_at
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  published_at: prismic.KeyTextField;
+    /**
+     * Published at field in *JobSidebar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_sidebar.default.primary.published_at
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    published_at: prismic.KeyTextField;
 
-  /**
-   * Experience field in *JobSidebar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_sidebar.default.primary.experience
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  experience: prismic.KeyTextField;
+    /**
+     * Experience field in *JobSidebar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_sidebar.default.primary.experience
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    experience: prismic.KeyTextField;
 
-  /**
-   * Hours per week field in *JobSidebar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_sidebar.default.primary.hours_per_week
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  hours_per_week: prismic.KeyTextField;
+    /**
+     * Hours per week field in *JobSidebar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_sidebar.default.primary.hours_per_week
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    hours_per_week: prismic.KeyTextField;
 
-  /**
-   * Hiring date field in *JobSidebar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_sidebar.default.primary.hiring_date
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  hiring_date: prismic.KeyTextField;
+    /**
+     * Hiring date field in *JobSidebar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_sidebar.default.primary.hiring_date
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    hiring_date: prismic.KeyTextField;
 
-  /**
-   * Share title field in *JobSidebar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_sidebar.default.primary.share_title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  share_title: prismic.KeyTextField;
+    /**
+     * Share title field in *JobSidebar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_sidebar.default.primary.share_title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    share_title: prismic.KeyTextField;
 
-  /**
-   * See all offers title field in *JobSidebar → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_sidebar.default.primary.see_all_offers_title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  see_all_offers_title: prismic.KeyTextField;
+    /**
+     * See all offers title field in *JobSidebar → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_sidebar.default.primary.see_all_offers_title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    see_all_offers_title: prismic.KeyTextField;
 
-  /**
-   * Link to all job offers field in *JobSidebar → Default → Primary*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: job_sidebar.default.primary.link_to_all_job_offers
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link_to_all_job_offers: prismic.LinkField;
+    /**
+     * Link to all job offers field in *JobSidebar → Default → Primary*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: job_sidebar.default.primary.link_to_all_job_offers
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link_to_all_job_offers: prismic.LinkField;
 }
 
 /**
@@ -3794,9 +3810,9 @@ export interface JobSidebarSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type JobSidebarSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<JobSidebarSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<JobSidebarSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -3817,15 +3833,15 @@ export type JobSidebarSlice = prismic.SharedSlice<'job_sidebar', JobSidebarSlice
  * Primary content in *PageTitleUnderlined → Default → Primary*
  */
 export interface PageTitleUnderlinedSliceDefaultPrimary {
-  /**
-   * Title field in *PageTitleUnderlined → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: page_title_underlined.default.primary.title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title field in *PageTitleUnderlined → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: page_title_underlined.default.primary.title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 }
 
 /**
@@ -3836,9 +3852,9 @@ export interface PageTitleUnderlinedSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type PageTitleUnderlinedSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<PageTitleUnderlinedSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<PageTitleUnderlinedSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -3859,55 +3875,55 @@ export type PageTitleUnderlinedSlice = prismic.SharedSlice<'page_title_underline
  * Primary content in *PressCard → Default → Primary*
  */
 export interface PressCardSliceDefaultPrimary {
-  /**
-   * Image field in *PressCard → Default → Primary*
-   *
-   * - **Field Type**: Image
-   * - **Placeholder**: *None*
-   * - **API ID Path**: press_card.default.primary.image
-   * - **Documentation**: https://prismic.io/docs/field#image
-   */
-  image: prismic.ImageField<never>;
+    /**
+     * Image field in *PressCard → Default → Primary*
+     *
+     * - **Field Type**: Image
+     * - **Placeholder**: *None*
+     * - **API ID Path**: press_card.default.primary.image
+     * - **Documentation**: https://prismic.io/docs/field#image
+     */
+    image: prismic.ImageField<never>;
 
-  /**
-   * title field in *PressCard → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: press_card.default.primary.title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * title field in *PressCard → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: press_card.default.primary.title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * description field in *PressCard → Default → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: press_card.default.primary.description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * description field in *PressCard → Default → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: press_card.default.primary.description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * link field in *PressCard → Default → Primary*
-   *
-   * - **Field Type**: Link
-   * - **Placeholder**: *None*
-   * - **API ID Path**: press_card.default.primary.link
-   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
-   */
-  link: prismic.LinkField;
+    /**
+     * link field in *PressCard → Default → Primary*
+     *
+     * - **Field Type**: Link
+     * - **Placeholder**: *None*
+     * - **API ID Path**: press_card.default.primary.link
+     * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+     */
+    link: prismic.LinkField;
 
-  /**
-   * link label field in *PressCard → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: press_card.default.primary.link_label
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  link_label: prismic.KeyTextField;
+    /**
+     * link label field in *PressCard → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: press_card.default.primary.link_label
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    link_label: prismic.KeyTextField;
 }
 
 /**
@@ -3918,9 +3934,9 @@ export interface PressCardSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type PressCardSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<PressCardSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<PressCardSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -3941,70 +3957,70 @@ export type PressCardSlice = prismic.SharedSlice<'press_card', PressCardSliceVar
  * Item in *TextAndStepper → Default → Primary → Stepper*
  */
 export interface TextAndStepperSliceDefaultPrimaryStepperItem {
-  /**
-   * Step title field in *TextAndStepper → Default → Primary → Stepper*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: text_and_stepper.default.primary.stepper[].step_title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  step_title: prismic.KeyTextField;
+    /**
+     * Step title field in *TextAndStepper → Default → Primary → Stepper*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: text_and_stepper.default.primary.stepper[].step_title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    step_title: prismic.KeyTextField;
 
-  /**
-   * Step description field in *TextAndStepper → Default → Primary → Stepper*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: text_and_stepper.default.primary.stepper[].step_description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  step_description: prismic.RichTextField;
+    /**
+     * Step description field in *TextAndStepper → Default → Primary → Stepper*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: text_and_stepper.default.primary.stepper[].step_description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    step_description: prismic.RichTextField;
 }
 
 /**
  * Primary content in *TextAndStepper → Default → Primary*
  */
 export interface TextAndStepperSliceDefaultPrimary {
-  /**
-   * Title light field in *TextAndStepper → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: text_and_stepper.default.primary.title_light
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_light: prismic.KeyTextField;
+    /**
+     * Title light field in *TextAndStepper → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: text_and_stepper.default.primary.title_light
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_light: prismic.KeyTextField;
 
-  /**
-   * Title bold field in *TextAndStepper → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: text_and_stepper.default.primary.title_bold
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_bold: prismic.KeyTextField;
+    /**
+     * Title bold field in *TextAndStepper → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: text_and_stepper.default.primary.title_bold
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_bold: prismic.KeyTextField;
 
-  /**
-   * Description field in *TextAndStepper → Default → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: text_and_stepper.default.primary.description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * Description field in *TextAndStepper → Default → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: text_and_stepper.default.primary.description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * Stepper field in *TextAndStepper → Default → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: text_and_stepper.default.primary.stepper[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  stepper: prismic.GroupField<Simplify<TextAndStepperSliceDefaultPrimaryStepperItem>>;
+    /**
+     * Stepper field in *TextAndStepper → Default → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: text_and_stepper.default.primary.stepper[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    stepper: prismic.GroupField<Simplify<TextAndStepperSliceDefaultPrimaryStepperItem>>;
 }
 
 /**
@@ -4015,9 +4031,9 @@ export interface TextAndStepperSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type TextAndStepperSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<TextAndStepperSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<TextAndStepperSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -4038,120 +4054,120 @@ export type TextAndStepperSlice = prismic.SharedSlice<'text_and_stepper', TextAn
  * Item in *Timeline → Default → Primary → Date*
  */
 export interface TimelineSliceDefaultPrimaryDateItem {
-  /**
-   * Year field in *Timeline → Default → Primary → Date*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: timeline.default.primary.date[].year
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  year: prismic.KeyTextField;
+    /**
+     * Year field in *Timeline → Default → Primary → Date*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: timeline.default.primary.date[].year
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    year: prismic.KeyTextField;
 
-  /**
-   * Title field in *Timeline → Default → Primary → Date*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: timeline.default.primary.date[].title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title field in *Timeline → Default → Primary → Date*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: timeline.default.primary.date[].title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Description field in *Timeline → Default → Primary → Date*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: timeline.default.primary.date[].description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * Description field in *Timeline → Default → Primary → Date*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: timeline.default.primary.date[].description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * Title 2 field in *Timeline → Default → Primary → Date*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: timeline.default.primary.date[].title_2
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_2: prismic.KeyTextField;
+    /**
+     * Title 2 field in *Timeline → Default → Primary → Date*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: timeline.default.primary.date[].title_2
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_2: prismic.KeyTextField;
 
-  /**
-   * Description 2 field in *Timeline → Default → Primary → Date*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: timeline.default.primary.date[].description_2
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description_2: prismic.RichTextField;
+    /**
+     * Description 2 field in *Timeline → Default → Primary → Date*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: timeline.default.primary.date[].description_2
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description_2: prismic.RichTextField;
 
-  /**
-   * Title 3 field in *Timeline → Default → Primary → Date*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: timeline.default.primary.date[].title_3
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_3: prismic.KeyTextField;
+    /**
+     * Title 3 field in *Timeline → Default → Primary → Date*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: timeline.default.primary.date[].title_3
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_3: prismic.KeyTextField;
 
-  /**
-   * Description 3 field in *Timeline → Default → Primary → Date*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: timeline.default.primary.date[].description_3
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description_3: prismic.RichTextField;
+    /**
+     * Description 3 field in *Timeline → Default → Primary → Date*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: timeline.default.primary.date[].description_3
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description_3: prismic.RichTextField;
 }
 
 /**
  * Primary content in *Timeline → Default → Primary*
  */
 export interface TimelineSliceDefaultPrimary {
-  /**
-   * Title light field in *Timeline → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: timeline.default.primary.title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title light field in *Timeline → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: timeline.default.primary.title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Title bold field in *Timeline → Default → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: timeline.default.primary.title_bold
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_bold: prismic.KeyTextField;
+    /**
+     * Title bold field in *Timeline → Default → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: timeline.default.primary.title_bold
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_bold: prismic.KeyTextField;
 
-  /**
-   * Description field in *Timeline → Default → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: timeline.default.primary.description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * Description field in *Timeline → Default → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: timeline.default.primary.description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * Date field in *Timeline → Default → Primary*
-   *
-   * - **Field Type**: Group
-   * - **Placeholder**: *None*
-   * - **API ID Path**: timeline.default.primary.date[]
-   * - **Documentation**: https://prismic.io/docs/field#group
-   */
-  date: prismic.GroupField<Simplify<TimelineSliceDefaultPrimaryDateItem>>;
+    /**
+     * Date field in *Timeline → Default → Primary*
+     *
+     * - **Field Type**: Group
+     * - **Placeholder**: *None*
+     * - **API ID Path**: timeline.default.primary.date[]
+     * - **Documentation**: https://prismic.io/docs/field#group
+     */
+    date: prismic.GroupField<Simplify<TimelineSliceDefaultPrimaryDateItem>>;
 }
 
 /**
@@ -4162,9 +4178,9 @@ export interface TimelineSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type TimelineSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<TimelineSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<TimelineSliceDefaultPrimary>,
+    never
 >;
 
 /**
@@ -4185,65 +4201,65 @@ export type TimelineSlice = prismic.SharedSlice<'timeline', TimelineSliceVariati
  * Primary content in *VideoAndTextGrid → VideoLeft → Primary*
  */
 export interface VideoAndTextGridSliceDefaultPrimary {
-  /**
-   * Title light field in *VideoAndTextGrid → VideoLeft → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: video_and_text_grid.default.primary.title_light
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_light: prismic.KeyTextField;
+    /**
+     * Title light field in *VideoAndTextGrid → VideoLeft → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: video_and_text_grid.default.primary.title_light
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_light: prismic.KeyTextField;
 
-  /**
-   * Title Bold field in *VideoAndTextGrid → VideoLeft → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: video_and_text_grid.default.primary.title
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title: prismic.KeyTextField;
+    /**
+     * Title Bold field in *VideoAndTextGrid → VideoLeft → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: video_and_text_grid.default.primary.title
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title: prismic.KeyTextField;
 
-  /**
-   * Description field in *VideoAndTextGrid → VideoLeft → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: video_and_text_grid.default.primary.description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * Description field in *VideoAndTextGrid → VideoLeft → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: video_and_text_grid.default.primary.description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * Video field in *VideoAndTextGrid → VideoLeft → Primary*
-   *
-   * - **Field Type**: Embed
-   * - **Placeholder**: *None*
-   * - **API ID Path**: video_and_text_grid.default.primary.video
-   * - **Documentation**: https://prismic.io/docs/field#embed
-   */
-  video: prismic.EmbedField;
+    /**
+     * Video field in *VideoAndTextGrid → VideoLeft → Primary*
+     *
+     * - **Field Type**: Embed
+     * - **Placeholder**: *None*
+     * - **API ID Path**: video_and_text_grid.default.primary.video
+     * - **Documentation**: https://prismic.io/docs/field#embed
+     */
+    video: prismic.EmbedField;
 
-  /**
-   * Mobile Description top field in *VideoAndTextGrid → VideoLeft → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: video_and_text_grid.default.primary.mobile_description_top
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  mobile_description_top: prismic.RichTextField;
+    /**
+     * Mobile Description top field in *VideoAndTextGrid → VideoLeft → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: video_and_text_grid.default.primary.mobile_description_top
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    mobile_description_top: prismic.RichTextField;
 
-  /**
-   * Mobile description bottom field in *VideoAndTextGrid → VideoLeft → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: video_and_text_grid.default.primary.mobile_description_bottom
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  mobile_description_bottom: prismic.RichTextField;
+    /**
+     * Mobile description bottom field in *VideoAndTextGrid → VideoLeft → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: video_and_text_grid.default.primary.mobile_description_bottom
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    mobile_description_bottom: prismic.RichTextField;
 }
 
 /**
@@ -4254,74 +4270,74 @@ export interface VideoAndTextGridSliceDefaultPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type VideoAndTextGridSliceDefault = prismic.SharedSliceVariation<
-  'default',
-  Simplify<VideoAndTextGridSliceDefaultPrimary>,
-  never
+    'default',
+    Simplify<VideoAndTextGridSliceDefaultPrimary>,
+    never
 >;
 
 /**
  * Primary content in *VideoAndTextGrid → VideoRight → Primary*
  */
 export interface VideoAndTextGridSliceVideoRightPrimary {
-  /**
-   * Title light field in *VideoAndTextGrid → VideoRight → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: video_and_text_grid.videoRight.primary.title_light
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_light: prismic.KeyTextField;
+    /**
+     * Title light field in *VideoAndTextGrid → VideoRight → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: video_and_text_grid.videoRight.primary.title_light
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_light: prismic.KeyTextField;
 
-  /**
-   * Title bold field in *VideoAndTextGrid → VideoRight → Primary*
-   *
-   * - **Field Type**: Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: video_and_text_grid.videoRight.primary.title_bold
-   * - **Documentation**: https://prismic.io/docs/field#key-text
-   */
-  title_bold: prismic.KeyTextField;
+    /**
+     * Title bold field in *VideoAndTextGrid → VideoRight → Primary*
+     *
+     * - **Field Type**: Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: video_and_text_grid.videoRight.primary.title_bold
+     * - **Documentation**: https://prismic.io/docs/field#key-text
+     */
+    title_bold: prismic.KeyTextField;
 
-  /**
-   * Description field in *VideoAndTextGrid → VideoRight → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: video_and_text_grid.videoRight.primary.description
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  description: prismic.RichTextField;
+    /**
+     * Description field in *VideoAndTextGrid → VideoRight → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: video_and_text_grid.videoRight.primary.description
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    description: prismic.RichTextField;
 
-  /**
-   * Video field in *VideoAndTextGrid → VideoRight → Primary*
-   *
-   * - **Field Type**: Embed
-   * - **Placeholder**: *None*
-   * - **API ID Path**: video_and_text_grid.videoRight.primary.video
-   * - **Documentation**: https://prismic.io/docs/field#embed
-   */
-  video: prismic.EmbedField;
+    /**
+     * Video field in *VideoAndTextGrid → VideoRight → Primary*
+     *
+     * - **Field Type**: Embed
+     * - **Placeholder**: *None*
+     * - **API ID Path**: video_and_text_grid.videoRight.primary.video
+     * - **Documentation**: https://prismic.io/docs/field#embed
+     */
+    video: prismic.EmbedField;
 
-  /**
-   * Mobile Description top field in *VideoAndTextGrid → VideoRight → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: video_and_text_grid.videoRight.primary.mobile_description_top
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  mobile_description_top: prismic.RichTextField;
+    /**
+     * Mobile Description top field in *VideoAndTextGrid → VideoRight → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: video_and_text_grid.videoRight.primary.mobile_description_top
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    mobile_description_top: prismic.RichTextField;
 
-  /**
-   * Mobile description bottom field in *VideoAndTextGrid → VideoRight → Primary*
-   *
-   * - **Field Type**: Rich Text
-   * - **Placeholder**: *None*
-   * - **API ID Path**: video_and_text_grid.videoRight.primary.mobile_description_bottom
-   * - **Documentation**: https://prismic.io/docs/field#rich-text-title
-   */
-  mobile_description_bottom: prismic.RichTextField;
+    /**
+     * Mobile description bottom field in *VideoAndTextGrid → VideoRight → Primary*
+     *
+     * - **Field Type**: Rich Text
+     * - **Placeholder**: *None*
+     * - **API ID Path**: video_and_text_grid.videoRight.primary.mobile_description_bottom
+     * - **Documentation**: https://prismic.io/docs/field#rich-text-title
+     */
+    mobile_description_bottom: prismic.RichTextField;
 }
 
 /**
@@ -4332,9 +4348,9 @@ export interface VideoAndTextGridSliceVideoRightPrimary {
  * - **Documentation**: https://prismic.io/docs/slice
  */
 export type VideoAndTextGridSliceVideoRight = prismic.SharedSliceVariation<
-  'videoRight',
-  Simplify<VideoAndTextGridSliceVideoRightPrimary>,
-  never
+    'videoRight',
+    Simplify<VideoAndTextGridSliceVideoRightPrimary>,
+    never
 >;
 
 /**
@@ -4352,181 +4368,181 @@ type VideoAndTextGridSliceVariation = VideoAndTextGridSliceDefault | VideoAndTex
 export type VideoAndTextGridSlice = prismic.SharedSlice<'video_and_text_grid', VideoAndTextGridSliceVariation>;
 
 declare module '@prismicio/client' {
-  interface CreateClient {
-    (repositoryNameOrEndpoint: string, options?: prismic.ClientConfig): prismic.Client<AllDocumentTypes>;
-  }
+    interface CreateClient {
+        (repositoryNameOrEndpoint: string, options?: prismic.ClientConfig): prismic.Client<AllDocumentTypes>;
+    }
 
-  namespace Content {
-    export type {
-      AtHomeDocument,
-      AtHomeDocumentData,
-      AtHomeDocumentDataSlicesSlice,
-      CartDocument,
-      CartDocumentData,
-      CartDocumentDataSlicesSlice,
-      CheckoutDocument,
-      CheckoutDocumentData,
-      CheckoutDocumentDataSlicesSlice,
-      ChefDocument,
-      ChefDocumentData,
-      ChefDocumentDataSlicesSlice,
-      ComingSoonDocument,
-      ComingSoonDocumentData,
-      ComingSoonDocumentDataSlicesSlice,
-      ContactDocument,
-      ContactDocumentData,
-      ContactDocumentDataSlicesSlice,
-      ContactFooterDocument,
-      ContactFooterDocumentData,
-      CreationsDocument,
-      CreationsDocumentData,
-      CreationsDocumentDataSlicesSlice,
-      DropdownCartDocument,
-      DropdownCartDocumentData,
-      FooterDocument,
-      FooterDocumentData,
-      FooterDocumentDataNavigationItem,
-      FooterDocumentDataGeneralLinksItem,
-      HomepageDocument,
-      HomepageDocumentData,
-      HomepageDocumentDataSlicesSlice,
-      JobOfferDocument,
-      JobOfferDocumentData,
-      JobOfferDocumentDataContractsDetailsItem,
-      JobOfferDocumentDataSlicesSlice,
-      MetaDocument,
-      MetaDocumentData,
-      MetaDocumentDataNavigationItem,
-      MetaDocumentDataNavigationRightItem,
-      MetaDocumentDataIconsItem,
-      MetaDocumentDataSidebarItem,
-      PageDocument,
-      PageDocumentData,
-      PageDocumentDataSlicesSlice,
-      PressDocument,
-      PressDocumentData,
-      PressDocumentDataSlicesSlice,
-      AllDocumentTypes,
-      BannerSlice,
-      BannerSliceDefaultPrimary,
-      BannerSliceVariation,
-      BannerSliceDefault,
-      BannerWithCalendarSlice,
-      BannerWithCalendarSliceDefaultPrimaryExcludedDatesItem,
-      BannerWithCalendarSliceDefaultPrimary,
-      BannerWithCalendarSliceCalendarOnlyPrimaryExcludedDatesItem,
-      BannerWithCalendarSliceCalendarOnlyPrimary,
-      BannerWithCalendarSliceVariation,
-      BannerWithCalendarSliceDefault,
-      BannerWithCalendarSliceCalendarOnly,
-      BannerWithTextSlice,
-      BannerWithTextSliceDefaultPrimary,
-      BannerWithTextSliceVariation,
-      BannerWithTextSliceDefault,
-      BillingFormSlice,
-      BillingFormSliceDefaultPrimaryFormFieldItem,
-      BillingFormSliceDefaultPrimary,
-      BillingFormSliceVariation,
-      BillingFormSliceDefault,
-      BlockTextCenteredSlice,
-      BlockTextCenteredSliceDefaultPrimary,
-      BlockTextCenteredSliceVariation,
-      BlockTextCenteredSliceDefault,
-      ClickAndCollectGridSlice,
-      ClickAndCollectGridSliceDefaultPrimaryProductItem,
-      ClickAndCollectGridSliceDefaultPrimary,
-      ClickAndCollectGridSliceVariation,
-      ClickAndCollectGridSliceDefault,
-      CtaRowSlice,
-      CtaRowSliceDefaultPrimaryCtaGroupItem,
-      CtaRowSliceDefaultPrimary,
-      CtaRowSliceVariation,
-      CtaRowSliceDefault,
-      CustomerLogosSlice,
-      CustomerLogosSliceDefaultPrimaryLogosItem,
-      CustomerLogosSliceDefaultPrimary,
-      CustomerLogosSliceVariation,
-      CustomerLogosSliceDefault,
-      DividerSlice,
-      DividerSliceDefaultPrimary,
-      DividerSliceVariation,
-      DividerSliceDefault,
-      FeatureGridSlice,
-      FeatureGridSliceDefaultPrimaryFeatureItem,
-      FeatureGridSliceDefaultPrimary,
-      FeatureGridSliceVariation,
-      FeatureGridSliceDefault,
-      FormSlice,
-      FormSliceDefaultPrimaryFormFieldItem,
-      FormSliceDefaultPrimary,
-      FormSliceVariation,
-      FormSliceDefault,
-      ImageCardWithCtaSlice,
-      ImageCardWithCtaSliceDefaultPrimaryImageCardItem,
-      ImageCardWithCtaSliceDefaultPrimary,
-      ImageCardWithCtaSliceVariation,
-      ImageCardWithCtaSliceDefault,
-      ImageGridSlice,
-      ImageGridSliceDefaultPrimaryImagesItem,
-      ImageGridSliceDefaultPrimary,
-      ImageGridSliceImagesOnlyPrimaryImagesItem,
-      ImageGridSliceImagesOnlyPrimaryCtaItem,
-      ImageGridSliceImagesOnlyPrimary,
-      ImageGridSliceImagesOnlyBgWhitePrimaryImagesItem,
-      ImageGridSliceImagesOnlyBgWhitePrimary,
-      ImageGridSliceVariation,
-      ImageGridSliceDefault,
-      ImageGridSliceImagesOnly,
-      ImageGridSliceImagesOnlyBgWhite,
-      ImageLeftAndTextGridSlice,
-      ImageLeftAndTextGridSliceDefaultPrimary,
-      ImageLeftAndTextGridSliceImageRightPrimary,
-      ImageLeftAndTextGridSliceVariation,
-      ImageLeftAndTextGridSliceDefault,
-      ImageLeftAndTextGridSliceImageRight,
-      ImageSliderSlice,
-      ImageSliderSliceDefaultPrimaryImageItem,
-      ImageSliderSliceDefaultPrimary,
-      ImageSliderSliceVariation,
-      ImageSliderSliceDefault,
-      ImageTextAndCtaGridLeftSlice,
-      ImageTextAndCtaGridLeftSliceDefaultPrimaryCardItem,
-      ImageTextAndCtaGridLeftSliceDefaultPrimary,
-      ImageTextAndCtaGridLeftSliceVariation,
-      ImageTextAndCtaGridLeftSliceDefault,
-      JobOffersSlice,
-      JobOffersSliceDefaultPrimaryJobItem,
-      JobOffersSliceDefaultPrimary,
-      JobOffersSliceVariation,
-      JobOffersSliceDefault,
-      JobSidebarSlice,
-      JobSidebarSliceDefaultPrimary,
-      JobSidebarSliceVariation,
-      JobSidebarSliceDefault,
-      PageTitleUnderlinedSlice,
-      PageTitleUnderlinedSliceDefaultPrimary,
-      PageTitleUnderlinedSliceVariation,
-      PageTitleUnderlinedSliceDefault,
-      PressCardSlice,
-      PressCardSliceDefaultPrimary,
-      PressCardSliceVariation,
-      PressCardSliceDefault,
-      TextAndStepperSlice,
-      TextAndStepperSliceDefaultPrimaryStepperItem,
-      TextAndStepperSliceDefaultPrimary,
-      TextAndStepperSliceVariation,
-      TextAndStepperSliceDefault,
-      TimelineSlice,
-      TimelineSliceDefaultPrimaryDateItem,
-      TimelineSliceDefaultPrimary,
-      TimelineSliceVariation,
-      TimelineSliceDefault,
-      VideoAndTextGridSlice,
-      VideoAndTextGridSliceDefaultPrimary,
-      VideoAndTextGridSliceVideoRightPrimary,
-      VideoAndTextGridSliceVariation,
-      VideoAndTextGridSliceDefault,
-      VideoAndTextGridSliceVideoRight,
-    };
-  }
+    namespace Content {
+        export type {
+            AtHomeDocument,
+            AtHomeDocumentData,
+            AtHomeDocumentDataSlicesSlice,
+            CartDocument,
+            CartDocumentData,
+            CartDocumentDataSlicesSlice,
+            CheckoutDocument,
+            CheckoutDocumentData,
+            CheckoutDocumentDataSlicesSlice,
+            ChefDocument,
+            ChefDocumentData,
+            ChefDocumentDataSlicesSlice,
+            ComingSoonDocument,
+            ComingSoonDocumentData,
+            ComingSoonDocumentDataSlicesSlice,
+            ContactDocument,
+            ContactDocumentData,
+            ContactDocumentDataSlicesSlice,
+            ContactFooterDocument,
+            ContactFooterDocumentData,
+            CreationsDocument,
+            CreationsDocumentData,
+            CreationsDocumentDataSlicesSlice,
+            DropdownCartDocument,
+            DropdownCartDocumentData,
+            FooterDocument,
+            FooterDocumentData,
+            FooterDocumentDataNavigationItem,
+            FooterDocumentDataGeneralLinksItem,
+            HomepageDocument,
+            HomepageDocumentData,
+            HomepageDocumentDataSlicesSlice,
+            JobOfferDocument,
+            JobOfferDocumentData,
+            JobOfferDocumentDataContractsDetailsItem,
+            JobOfferDocumentDataSlicesSlice,
+            MetaDocument,
+            MetaDocumentData,
+            MetaDocumentDataNavigationItem,
+            MetaDocumentDataNavigationRightItem,
+            MetaDocumentDataIconsItem,
+            MetaDocumentDataSidebarItem,
+            PageDocument,
+            PageDocumentData,
+            PageDocumentDataSlicesSlice,
+            PressDocument,
+            PressDocumentData,
+            PressDocumentDataSlicesSlice,
+            AllDocumentTypes,
+            BannerSlice,
+            BannerSliceDefaultPrimary,
+            BannerSliceVariation,
+            BannerSliceDefault,
+            BannerWithCalendarSlice,
+            BannerWithCalendarSliceDefaultPrimaryExcludedDatesItem,
+            BannerWithCalendarSliceDefaultPrimary,
+            BannerWithCalendarSliceCalendarOnlyPrimaryExcludedDatesItem,
+            BannerWithCalendarSliceCalendarOnlyPrimary,
+            BannerWithCalendarSliceVariation,
+            BannerWithCalendarSliceDefault,
+            BannerWithCalendarSliceCalendarOnly,
+            BannerWithTextSlice,
+            BannerWithTextSliceDefaultPrimary,
+            BannerWithTextSliceVariation,
+            BannerWithTextSliceDefault,
+            BillingFormSlice,
+            BillingFormSliceDefaultPrimaryFormFieldItem,
+            BillingFormSliceDefaultPrimary,
+            BillingFormSliceVariation,
+            BillingFormSliceDefault,
+            BlockTextCenteredSlice,
+            BlockTextCenteredSliceDefaultPrimary,
+            BlockTextCenteredSliceVariation,
+            BlockTextCenteredSliceDefault,
+            ClickAndCollectGridSlice,
+            ClickAndCollectGridSliceDefaultPrimaryProductItem,
+            ClickAndCollectGridSliceDefaultPrimary,
+            ClickAndCollectGridSliceVariation,
+            ClickAndCollectGridSliceDefault,
+            CtaRowSlice,
+            CtaRowSliceDefaultPrimaryCtaGroupItem,
+            CtaRowSliceDefaultPrimary,
+            CtaRowSliceVariation,
+            CtaRowSliceDefault,
+            CustomerLogosSlice,
+            CustomerLogosSliceDefaultPrimaryLogosItem,
+            CustomerLogosSliceDefaultPrimary,
+            CustomerLogosSliceVariation,
+            CustomerLogosSliceDefault,
+            DividerSlice,
+            DividerSliceDefaultPrimary,
+            DividerSliceVariation,
+            DividerSliceDefault,
+            FeatureGridSlice,
+            FeatureGridSliceDefaultPrimaryFeatureItem,
+            FeatureGridSliceDefaultPrimary,
+            FeatureGridSliceVariation,
+            FeatureGridSliceDefault,
+            FormSlice,
+            FormSliceDefaultPrimaryFormFieldItem,
+            FormSliceDefaultPrimary,
+            FormSliceVariation,
+            FormSliceDefault,
+            ImageCardWithCtaSlice,
+            ImageCardWithCtaSliceDefaultPrimaryImageCardItem,
+            ImageCardWithCtaSliceDefaultPrimary,
+            ImageCardWithCtaSliceVariation,
+            ImageCardWithCtaSliceDefault,
+            ImageGridSlice,
+            ImageGridSliceDefaultPrimaryImagesItem,
+            ImageGridSliceDefaultPrimary,
+            ImageGridSliceImagesOnlyPrimaryImagesItem,
+            ImageGridSliceImagesOnlyPrimaryCtaItem,
+            ImageGridSliceImagesOnlyPrimary,
+            ImageGridSliceImagesOnlyBgWhitePrimaryImagesItem,
+            ImageGridSliceImagesOnlyBgWhitePrimary,
+            ImageGridSliceVariation,
+            ImageGridSliceDefault,
+            ImageGridSliceImagesOnly,
+            ImageGridSliceImagesOnlyBgWhite,
+            ImageLeftAndTextGridSlice,
+            ImageLeftAndTextGridSliceDefaultPrimary,
+            ImageLeftAndTextGridSliceImageRightPrimary,
+            ImageLeftAndTextGridSliceVariation,
+            ImageLeftAndTextGridSliceDefault,
+            ImageLeftAndTextGridSliceImageRight,
+            ImageSliderSlice,
+            ImageSliderSliceDefaultPrimaryImageItem,
+            ImageSliderSliceDefaultPrimary,
+            ImageSliderSliceVariation,
+            ImageSliderSliceDefault,
+            ImageTextAndCtaGridLeftSlice,
+            ImageTextAndCtaGridLeftSliceDefaultPrimaryCardItem,
+            ImageTextAndCtaGridLeftSliceDefaultPrimary,
+            ImageTextAndCtaGridLeftSliceVariation,
+            ImageTextAndCtaGridLeftSliceDefault,
+            JobOffersSlice,
+            JobOffersSliceDefaultPrimaryJobItem,
+            JobOffersSliceDefaultPrimary,
+            JobOffersSliceVariation,
+            JobOffersSliceDefault,
+            JobSidebarSlice,
+            JobSidebarSliceDefaultPrimary,
+            JobSidebarSliceVariation,
+            JobSidebarSliceDefault,
+            PageTitleUnderlinedSlice,
+            PageTitleUnderlinedSliceDefaultPrimary,
+            PageTitleUnderlinedSliceVariation,
+            PageTitleUnderlinedSliceDefault,
+            PressCardSlice,
+            PressCardSliceDefaultPrimary,
+            PressCardSliceVariation,
+            PressCardSliceDefault,
+            TextAndStepperSlice,
+            TextAndStepperSliceDefaultPrimaryStepperItem,
+            TextAndStepperSliceDefaultPrimary,
+            TextAndStepperSliceVariation,
+            TextAndStepperSliceDefault,
+            TimelineSlice,
+            TimelineSliceDefaultPrimaryDateItem,
+            TimelineSliceDefaultPrimary,
+            TimelineSliceVariation,
+            TimelineSliceDefault,
+            VideoAndTextGridSlice,
+            VideoAndTextGridSliceDefaultPrimary,
+            VideoAndTextGridSliceVideoRightPrimary,
+            VideoAndTextGridSliceVariation,
+            VideoAndTextGridSliceDefault,
+            VideoAndTextGridSliceVideoRight,
+        };
+    }
 }

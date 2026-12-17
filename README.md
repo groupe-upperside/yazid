@@ -1,79 +1,50 @@
-# Prismic + Next.js Yazid bakery website
+# Yazid Ichemrahen
 
-- **Learn more about Prismic and Next.js**: [Prismic Next.js Documentation][prismic-docs]
+Site de Yazid Ichemrahen, avec contenu éditorial FR/EN dans **Prismic**, catalogue et click & collect via **Snipcart**, contact via **Mailjet** et réservations via **Zenchef**.
 
-## 🚀 Quick Start
+Le socle technique suit `riad` et `bda-front` : Next.js 16.3.5, React 19.3, TypeScript strict, Tailwind CSS 4, Bun, ESLint, Prettier, Husky et Conventional Commits. Prismic reste le CMS : les modèles, identifiants des slices, traductions, previews et Slice Machine sont conservés.
 
-To start the project, run the following command:
+## Démarrer
+
+Node.js 24 (`.nvmrc`) et Bun 1.3.x sont nécessaires.
 
 ```sh
-npm run dev
+bun install --frozen-lockfile
+cp .env.example .env # seulement si aucun environnement local n'existe
+bun run dev
 ```
 
-## How to use the project
+Le site écoute sur `http://localhost:3000` et Slice Machine sur `http://localhost:9999`. `bun run next:dev` lance uniquement Next.js. Le dépôt Prismic par défaut est `yazid` ; `SNIPCART_KEY` est la clé publique à renseigner pour le panier. Les secrets Mailjet et Snipcart restent côté serveur.
 
-To edit the content of this project, go to [prismic.io/dashboard](https://prismic.io/dashboard), click on the repository for this website, and start editing.
+## Qualité
 
-### Create a page
+```sh
+bun run validate             # lint, types, tests unitaires et intégration
+bun run prettier:check
+bun run test:deploy          # intégrité, retour arrière et transfert SSH simulés
+bun run test:e2e             # build puis Chromium sur les pages Prismic
+bun run test:e2e:visual      # références desktop/mobile (après build)
+```
 
-To create a page, click on the green pencil icon, then select **Page**.
+Installer Chromium une fois avec `bunx playwright install chromium`. Les tests ne passent aucune commande réelle ni n'envoient d'email. Les tests navigateur utilisent le contenu Prismic publié ; les modifications éditoriales peuvent nécessiter une mise à jour volontaire des références.
 
-Pages are made of Slices. You can add and rearrange Slices to your pages.
+## Structure
 
-Your new page will be accessible by its URL, but it won't appear on the website automatically. To let users discover it, add it to the navigation.
+- `app/[lang]/` : routes publiques, paramètres asynchrones Next.js, métadonnées.
+- `components/slices/` : slices Prismic avec leurs modèles, mocks et captures Slice Machine.
+- `components/features/` : produits et panier ; `components/layout/` : navigation et pied de page.
+- `components/common/` et `components/ui/` : rendus Prismic et contrôles partagés.
+- `lib/prismic/` : client, résolveurs et chargement partagé des pages CMS.
+- `lib/snipcart/`, `lib/hooks/` : frontière SDK et abonnements ; `lib/actions/` : Mailjet côté serveur.
+- `types/` : contrats métier ; `styles/globals.css` : thème historique et styles Snipcart.
+- `customtypes/`, `prismicio-types.d.ts`, `slicemachine.config.json` : contrats CMS conservés.
 
-### Preview documents
+## Production
 
-If you chose this starter when you created a new repository from the Prismic Dashboard, then your repository is preconfigured with previews on localhost. To change the preview configuration or add previews to your production or staging environments, see [Preview Drafts in Next.js](https://prismic.io/docs/technologies/preview-content-nextjs) in the Prismic documentation.
+`https://yazid-ichemrahen.com` → reverse proxy de l'hôte → `127.0.0.1:3002` → Next.js dans Docker sur `3000`.
 
-### Customize this website
+La livraison reprend celle du riad sur le serveur `10.3.34.55`, via le bastion S4all. Le projet Compose `yazid-production`, l'image `yazid-front` et le dossier `/srv/docker-compose/yazid-prod` sont propres à Yazid. Bun installe les dépendances et construit le site ; Node.js 24 exécute le serveur standalone de production.
 
-This website is preconfigured with Prismic. It has three Prismic packages installed:
+Une release GitHub stable publiée lance la CI, construit et teste l'image, puis livre cette même image avec vérification d'intégrité et retour arrière si le contrôle de santé échoue. Un lancement manuel de la CI ne déploie pas.
 
-- `@prismicio/client` provides helpers for fetching content from Prismic
-- `@prismicio/react` provides React components for rendering content from Prismic
-- `@prismicio/next` provides a wrapper component to configure Prismic previews
-
-These packages are already integrated and employed in this app. Take a look at the code to see how they're used.
-
-### Edit the code
-
-There are two steps to rendering content from Prismic in your Next.js project:
-
-1. Fetch content from the Prismic API using `@prismicio/client`.
-2. Template the content using components from `@prismicio/react`.
-
-Here are some of the files in your project that you can edit:
-
-- `prismicio.ts` - This file includes configuration for `@prismicio/client` and exports useful API helpers.
-- `app/layout.tsx` - This is your layout component, which includes configuration for `@prismicio/react` and `@prismicio/next`.
-- `app/page.tsx` - This is the app homepage. It queries and renders a page document with the UID (unique identifier) "home" from the Prismic API.
-- `app/[uid]/page.tsx` - This is the page component, which queries and renders a page document from your Prismic repository based on the UID.
-- `slices/*/index.tsx` - Each Slice in your project has an index.tsx file that renders the Slice component. Edit this file to customize your Slices.
-
-These are important files that you should leave as-is:
-
-- `app/api/exit-preview/route.ts` - Do not edit or delete this file. This is the API endpoint to close a Prismic preview session.
-- `app/api/preview/route.ts` - Do not edit or delete this file. This is the API endpoint to launch a Prismic preview session.
-- `app/slice-simulator/page.tsx` - Do not edit or delete this file. This file simulates your Slice components in development.
-- `slices/` - This directory contains Slice components, which are generated programmatically by Slice Machine. To customize a Slice template, you can edit the Slice's index.tsx file. To add Slices, delete Slices, or edit Slice models, use Slice Machine (more info below).
-
-Learn more about how to edit your components with [Fetch Data in Next.js](https://prismic.io/docs/technologies/fetch-data-nextjs) and [Template Content in Next.js](https://prismic.io/docs/technologies/template-content-nextjs).
-
-Learn more about how to use [TypeScript with Prismic](https://prismic.io/docs/typescript-nextjs).
-
-### Edit content models with Slice Machine
-
-This project includes an application called Slice Machine, which generates models for your Custom Types and Slices. Slice Machine stores the models locally in your codebase, so you can save and version them. It also syncs your models to Prismic. To learn how to use Slice Machine, read [Model Content in Next.js](https://prismic.io/docs/technologies/model-content-nextjs).
-
-If you change or add to your Custom Types, you'll need to update your route handling to match. To learn how to do that, read [Define Paths in Next.js](https://prismic.io/docs/technologies/define-paths-nextjs).
-
-## Documentation
-
-For the official Prismic documentation, see [Prismic's guide for Next.js][prismic-docs] or the [technical references for the installed Prismic packages](https://prismic.io/docs/technologies/technical-references).
-
-[prismic]: https://prismic.io/
-[prismic-docs]: https://prismic.io/docs/technologies/nextjs
-[prismic-sign-up]: https://prismic.io/dashboard/signup
-[nextjs]: https://nextjs.org/
-[live-demo]: https://nextjs-starter-prismic-minimal.vercel.app/
+Voir [Déploiement](docs/deployment.md), [Tests](docs/testing.md) et [Revue frontend](docs/frontend-review.md).
