@@ -1,0 +1,39 @@
+name: Define env
+description: Generate public build and private runtime environment files.
+inputs:
+    NEXT_PUBLIC_PRISMIC_ENVIRONMENT:
+        description: Prismic repository name.
+        required: false
+        default: yazid
+    SNIPCART_KEY:
+        description: Publishable Snipcart key included in public HTML.
+        required: true
+    SNIPCART_SECRET_KEY:
+        description: Server-only Snipcart API secret.
+        required: false
+    APP_MAILJET_KEY:
+        description: Mailjet API key.
+        required: false
+    APP_MAILJET_SECRET:
+        description: Mailjet API secret.
+        required: false
+    SLICE_SIMULATOR_SECRET:
+        description: Production Slice Simulator secret.
+        required: false
+    runtime_file:
+        description: Private Compose environment file to generate.
+        required: false
+runs:
+    using: composite
+    steps:
+        - name: Render environment files
+          shell: bash
+          env:
+              NEXT_PUBLIC_PRISMIC_ENVIRONMENT: ${{ inputs.NEXT_PUBLIC_PRISMIC_ENVIRONMENT }}
+              SNIPCART_KEY: ${{ inputs.SNIPCART_KEY }}
+              SNIPCART_SECRET_KEY: ${{ inputs.SNIPCART_SECRET_KEY }}
+              APP_MAILJET_KEY: ${{ inputs.APP_MAILJET_KEY }}
+              APP_MAILJET_SECRET: ${{ inputs.APP_MAILJET_SECRET }}
+              SLICE_SIMULATOR_SECRET: ${{ inputs.SLICE_SIMULATOR_SECRET }}
+              RUNTIME_ENV_FILE: ${{ inputs.runtime_file }}
+          run: node "$GITHUB_ACTION_PATH/../../../scripts/define-env.cjs"

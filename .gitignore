@@ -36,3 +36,16 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 /.idea
+
+# Tooling and generated files
+.idea/
+*.iml
+.agents/
+.codex
+.env*
+!.env.example
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+release/

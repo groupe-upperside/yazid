@@ -1,0 +1,106 @@
+{
+    "id": "timeline",
+    "type": "SharedSlice",
+    "name": "Timeline",
+    "description": "Timeline",
+    "variations": [
+        {
+            "id": "default",
+            "name": "Default",
+            "docURL": "...",
+            "version": "initial",
+            "description": "Default",
+            "imageUrl": "",
+            "primary": {
+                "title": {
+                    "type": "Text",
+                    "config": {
+                        "label": "Title light",
+                        "placeholder": ""
+                    }
+                },
+                "title_bold": {
+                    "type": "Text",
+                    "config": {
+                        "label": "Title bold",
+                        "placeholder": ""
+                    }
+                },
+                "description": {
+                    "type": "StructuredText",
+                    "config": {
+                        "label": "Description",
+                        "placeholder": "",
+                        "allowTargetBlank": true,
+                        "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+                    }
+                },
+                "date": {
+                    "type": "Group",
+                    "config": {
+                        "label": "Date",
+                        "repeat": true,
+                        "fields": {
+                            "year": {
+                                "type": "Text",
+                                "config": {
+                                    "label": "Year",
+                                    "placeholder": ""
+                                }
+                            },
+                            "title": {
+                                "type": "Text",
+                                "config": {
+                                    "label": "Title",
+                                    "placeholder": ""
+                                }
+                            },
+                            "description": {
+                                "type": "StructuredText",
+                                "config": {
+                                    "label": "Description",
+                                    "placeholder": "",
+                                    "allowTargetBlank": true,
+                                    "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+                                }
+                            },
+                            "title_2": {
+                                "type": "Text",
+                                "config": {
+                                    "label": "Title 2",
+                                    "placeholder": ""
+                                }
+                            },
+                            "description_2": {
+                                "type": "StructuredText",
+                                "config": {
+                                    "label": "Description 2",
+                                    "placeholder": "",
+                                    "allowTargetBlank": true,
+                                    "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+                                }
+                            },
+                            "title_3": {
+                                "type": "Text",
+                                "config": {
+                                    "label": "Title 3",
+                                    "placeholder": ""
+                                }
+                            },
+                            "description_3": {
+                                "type": "StructuredText",
+                                "config": {
+                                    "label": "Description 3",
+                                    "placeholder": "",
+                                    "allowTargetBlank": true,
+                                    "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "items": {}
+        }
+    ]
+}

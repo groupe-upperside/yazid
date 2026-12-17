@@ -1,2 +1,9 @@
-.slicemachine
-.next
+.next/
+node_modules/
+.cache/
+translations/
+tsconfig.tsbuildinfo
+bun.lock
+*.key
+*.pem
+CHANGELOG.md

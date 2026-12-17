@@ -1,0 +1,137 @@
+{
+    "id": "click_and_collect_grid",
+    "type": "SharedSlice",
+    "name": "ClickAndCollectGrid",
+    "description": "ClickAndCollectGrid",
+    "variations": [
+        {
+            "id": "default",
+            "name": "Default",
+            "docURL": "...",
+            "version": "initial",
+            "description": "Default",
+            "imageUrl": "",
+            "primary": {
+                "grid_title_bold": {
+                    "type": "Text",
+                    "config": {
+                        "label": "Grid title bold",
+                        "placeholder": ""
+                    }
+                },
+                "number_per_row": {
+                    "type": "Number",
+                    "config": {
+                        "label": "Number per row",
+                        "placeholder": ""
+                    }
+                },
+                "product": {
+                    "type": "Group",
+                    "config": {
+                        "label": "Product",
+                        "repeat": true,
+                        "fields": {
+                            "image": {
+                                "type": "Image",
+                                "config": {
+                                    "label": "Image",
+                                    "constraint": {},
+                                    "thumbnails": []
+                                }
+                            },
+                            "image2": {
+                                "type": "Image",
+                                "config": {
+                                    "label": "Image2",
+                                    "constraint": {},
+                                    "thumbnails": []
+                                }
+                            },
+                            "product_name": {
+                                "type": "Text",
+                                "config": {
+                                    "label": "Product name",
+                                    "placeholder": ""
+                                }
+                            },
+                            "product_price": {
+                                "type": "Number",
+                                "config": {
+                                    "label": "Product price",
+                                    "placeholder": ""
+                                }
+                            },
+                            "product_description": {
+                                "type": "StructuredText",
+                                "config": {
+                                    "label": "Product description",
+                                    "placeholder": "",
+                                    "allowTargetBlank": true,
+                                    "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+                                }
+                            },
+                            "product_allergens": {
+                                "type": "Text",
+                                "config": {
+                                    "label": "Product allergens",
+                                    "placeholder": ""
+                                }
+                            },
+                            "product_id": {
+                                "type": "Number",
+                                "config": {
+                                    "label": "Product id",
+                                    "placeholder": ""
+                                }
+                            },
+                            "product_min_quantity": {
+                                "type": "Number",
+                                "config": {
+                                    "label": "Product min quantity",
+                                    "placeholder": ""
+                                }
+                            },
+                            "product_max_quantity": {
+                                "type": "Number",
+                                "config": {
+                                    "label": "Product max quantity",
+                                    "placeholder": ""
+                                }
+                            },
+                            "linked_products_ids": {
+                                "type": "Text",
+                                "config": {
+                                    "label": "Linked products ids",
+                                    "placeholder": ""
+                                }
+                            },
+                            "orderable_from": {
+                                "type": "Date",
+                                "config": {
+                                    "label": "Orderable from",
+                                    "placeholder": "Premier jour de retrait possible (inclus)"
+                                }
+                            },
+                            "orderable_to": {
+                                "type": "Date",
+                                "config": {
+                                    "label": "Orderable to",
+                                    "placeholder": "Dernier jour de retrait possible (inclus)"
+                                }
+                            },
+                            "preparation_days": {
+                                "type": "Number",
+                                "config": {
+                                    "label": "Preparation days",
+                                    "placeholder": "Jours de préparation avant retrait (ex. 2 : commandé le 17, retrait dès le 19)"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "items": {}
+        }
+    ]
+}

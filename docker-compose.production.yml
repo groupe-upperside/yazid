@@ -1,0 +1,24 @@
+services:
+    next-front:
+        image: yazid-front:${IMAGE_TAG:-local}
+        build:
+            context: .
+            target: production
+            args:
+                NEXT_PUBLIC_PRISMIC_ENVIRONMENT: ${NEXT_PUBLIC_PRISMIC_ENVIRONMENT:-yazid}
+                SNIPCART_KEY: ${SNIPCART_KEY:?Renseigner la clé publique Snipcart}
+        restart: unless-stopped
+        init: true
+        ports:
+            - '127.0.0.1:3002:3000'
+        environment:
+            SNIPCART_KEY: ${SNIPCART_KEY:?Renseigner la clé publique Snipcart}
+            SNIPCART_SECRET_KEY: ${SNIPCART_SECRET_KEY:?Renseigner SNIPCART_SECRET_KEY}
+            APP_MAILJET_KEY: ${APP_MAILJET_KEY:?Renseigner APP_MAILJET_KEY}
+            APP_MAILJET_SECRET: ${APP_MAILJET_SECRET:?Renseigner APP_MAILJET_SECRET}
+            SLICE_SIMULATOR_SECRET: ${SLICE_SIMULATOR_SECRET:?Renseigner SLICE_SIMULATOR_SECRET}
+        logging:
+            driver: json-file
+            options:
+                max-size: '10m'
+                max-file: '3'
