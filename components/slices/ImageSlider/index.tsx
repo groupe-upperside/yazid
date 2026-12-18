@@ -10,6 +10,8 @@ import {useEffect, useRef, useState} from 'react';
  */
 export type ImageSliderProps = SliceComponentProps<Content.ImageSliderSlice>;
 
+const VIDEO_SLIDE_DELAY_MS = 30_000;
+
 /**
  * Component for "ImageSlider" Slices.
  */
@@ -23,6 +25,7 @@ const ImageSlider = ({slice}: ImageSliderProps): React.JSX.Element => {
         videoRefs.current.forEach((video, index) => {
             if (!video) return;
             if (index === currentIndex) {
+                video.currentTime = 0;
                 video.play().catch(() => undefined);
             } else {
                 video.pause();
@@ -30,18 +33,21 @@ const ImageSlider = ({slice}: ImageSliderProps): React.JSX.Element => {
         });
     }, [currentIndex]);
 
+    // Video slides stay on screen longer than image slides. The timer restarts on every slide
+    // change, so manual navigation also gives the new slide its full duration.
+    const currentIsVideo = isFilled.linkToMedia(images[currentIndex]?.video);
     useEffect(() => {
         if (slice.primary.auto_slide && images.length > 1) {
-            const interval = setInterval(
-                () => {
-                    setCurrentIndex((prevIndex) => (prevIndex + 1) % images.length);
-                },
-                (slice.primary.auto_slide_delay_ms as number) ?? 3000,
-            );
-            return () => clearInterval(interval);
+            const delay = currentIsVideo
+                ? VIDEO_SLIDE_DELAY_MS
+                : ((slice.primary.auto_slide_delay_ms as number | null) ?? 3000);
+            const timeout = setTimeout(() => {
+                setCurrentIndex((prevIndex) => (prevIndex + 1) % images.length);
+            }, delay);
+            return () => clearTimeout(timeout);
         }
         return undefined;
-    }, [images.length, slice.primary.auto_slide, slice.primary.auto_slide_delay_ms]);
+    }, [currentIndex, currentIsVideo, images.length, slice.primary.auto_slide, slice.primary.auto_slide_delay_ms]);
 
     const goToPrevious = () => {
         setCurrentIndex((prevIndex) => (prevIndex === 0 ? images.length - 1 : prevIndex - 1));
