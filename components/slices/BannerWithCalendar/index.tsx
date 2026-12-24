@@ -10,6 +10,7 @@ import CartRows from '@/components/features/cart/CartRows';
 import DatePicker from '@/components/features/cart/DatePicker';
 import SectionTitle from '@/components/ui/SectionTitle';
 import TimeSlotPicker from '@/components/features/cart/TimeSlotPicker';
+import {isClosedDay} from '@/lib/utils/pickupDays';
 
 const parisDateTimeFormatter = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Europe/Paris',
@@ -19,11 +20,6 @@ const parisDateTimeFormatter = new Intl.DateTimeFormat('en-GB', {
     hour: '2-digit',
     hour12: false,
 });
-
-const isBlockedWeekday = (date: Date) => {
-    const day = date.getDay();
-    return day === 0 || day === 1;
-};
 
 const getParisDateParts = (date: Date) => {
     const parts = parisDateTimeFormatter.formatToParts(date);
@@ -46,7 +42,7 @@ const getNextPickupDate = (now: Date) => {
     minDate.setHours(0, 0, 0, 0);
     minDate.setDate(minDate.getDate() + (hour < 21 ? 1 : 2));
 
-    while (isBlockedWeekday(minDate)) {
+    while (isClosedDay(minDate)) {
         minDate.setDate(minDate.getDate() + 1);
     }
 

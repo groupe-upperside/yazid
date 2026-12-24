@@ -13,6 +13,7 @@ import {FaRegCalendar} from 'react-icons/fa';
 
 import {useCartCustomFields, useCartItems} from '@/lib/hooks/useSnipcart';
 import {getOrderableWindow, type OrderableWindow} from '@/lib/utils/orderableDates';
+import {isClosedDay} from '@/lib/utils/pickupDays';
 
 registerLocale('fr', fr);
 
@@ -21,10 +22,6 @@ type Props = {
     excludedDates: GroupField;
     minDate?: Date;
 };
-
-const ALLOWED_OVERRIDE_DATES: Date[] = [startOfDay(new Date(2026, 4, 31))];
-
-const isAllowedOverride = (date: Date) => ALLOWED_OVERRIDE_DATES.some((d) => d.getTime() === date.getTime());
 
 // Products may restrict pickup to an inclusive date range (set in Prismic); the cart keeps the intersection.
 const isBlockedDate = (date: Date, excludedDates: Date[], orderable: OrderableWindow) => {
@@ -35,8 +32,7 @@ const isBlockedDate = (date: Date, excludedDates: Date[], orderable: OrderableWi
         if (orderable.end && day > orderable.end) return true;
     }
     if (excludedDates.some((ex) => ex.getTime() === day.getTime())) return true;
-    if (isAllowedOverride(day)) return false;
-    return day.getDay() === 0 || day.getDay() === 1;
+    return isClosedDay(day);
 };
 
 const getRestrictionMessage = (start: Date | null, end: Date | null, isFr: boolean) => {
